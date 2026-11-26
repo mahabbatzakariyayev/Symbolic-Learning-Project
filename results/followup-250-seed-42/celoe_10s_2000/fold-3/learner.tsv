@@ -1,0 +1,6 @@
+expression	GillAttachmentFree
+expression_length	1
+candidates_tested	2000
+initialization_seconds	6.2532663
+learning_seconds	1.2957325
+evaluation_seconds	0.8980622

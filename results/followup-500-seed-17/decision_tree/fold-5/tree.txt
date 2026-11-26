@@ -1,0 +1,13 @@
+|--- odor=none <= 0.50
+|   |--- odor=anise <= 0.50
+|   |   |--- odor=almond <= 0.50
+|   |   |   |--- class: p
+|   |   |--- odor=almond >  0.50
+|   |   |   |--- class: e
+|   |--- odor=anise >  0.50
+|   |   |--- class: e
+|--- odor=none >  0.50
+|   |--- spore-print-color=green <= 0.50
+|   |   |--- class: e
+|   |--- spore-print-color=green >  0.50
+|   |   |--- class: p

@@ -1,0 +1,34 @@
+|--- stalk-surface-below-ring=silky <= 0.50
+|   |--- gill-size=broad <= 0.50
+|   |   |--- cap-surface=fibrous <= 0.50
+|   |   |   |--- odor=almond <= 0.50
+|   |   |   |   |--- gill-color=chocolate <= 0.50
+|   |   |   |   |   |--- class: p
+|   |   |   |   |--- gill-color=chocolate >  0.50
+|   |   |   |   |   |--- class: e
+|   |   |   |--- odor=almond >  0.50
+|   |   |   |   |--- class: e
+|   |   |--- cap-surface=fibrous >  0.50
+|   |   |   |--- odor=creosote <= 0.50
+|   |   |   |   |--- stalk-surface-above-ring=silky <= 0.50
+|   |   |   |   |   |--- class: e
+|   |   |   |   |--- stalk-surface-above-ring=silky >  0.50
+|   |   |   |   |   |--- class: p
+|   |   |   |--- odor=creosote >  0.50
+|   |   |   |   |--- class: p
+|   |--- gill-size=broad >  0.50
+|   |   |--- odor=foul <= 0.50
+|   |   |   |--- ring-type=none <= 0.50
+|   |   |   |   |--- spore-print-color=green <= 0.50
+|   |   |   |   |   |--- class: e
+|   |   |   |   |--- spore-print-color=green >  0.50
+|   |   |   |   |   |--- class: p
+|   |   |   |--- ring-type=none >  0.50
+|   |   |   |   |--- class: p
+|   |   |--- odor=foul >  0.50
+|   |   |   |--- class: p
+|--- stalk-surface-below-ring=silky >  0.50
+|   |--- odor=none <= 0.50
+|   |   |--- class: p
+|   |--- odor=none >  0.50
+|   |   |--- class: e

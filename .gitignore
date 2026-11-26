@@ -1,0 +1,7 @@
+.tools/
+.venv/
+__pycache__/
+*.pyc
+/presentation-prep/
+/.chart-data-*/
+/submission/*.zip

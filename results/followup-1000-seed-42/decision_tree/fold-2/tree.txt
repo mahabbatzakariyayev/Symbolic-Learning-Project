@@ -1,0 +1,28 @@
+|--- odor=none <= 0.50
+|   |--- stalk-root=club <= 0.50
+|   |   |--- stalk-root=rooted <= 0.50
+|   |   |   |--- odor=almond <= 0.50
+|   |   |   |   |--- odor=anise <= 0.50
+|   |   |   |   |   |--- class: p
+|   |   |   |   |--- odor=anise >  0.50
+|   |   |   |   |   |--- class: e
+|   |   |   |--- odor=almond >  0.50
+|   |   |   |   |--- class: e
+|   |   |--- stalk-root=rooted >  0.50
+|   |   |   |--- class: e
+|   |--- stalk-root=club >  0.50
+|   |   |--- stalk-color-below-ring=cinnamon <= 0.50
+|   |   |   |--- class: e
+|   |   |--- stalk-color-below-ring=cinnamon >  0.50
+|   |   |   |--- class: p
+|--- odor=none >  0.50
+|   |--- spore-print-color=green <= 0.50
+|   |   |--- stalk-surface-below-ring=scaly <= 0.50
+|   |   |   |--- class: e
+|   |   |--- stalk-surface-below-ring=scaly >  0.50
+|   |   |   |--- ring-number=two <= 0.50
+|   |   |   |   |--- class: p
+|   |   |   |--- ring-number=two >  0.50
+|   |   |   |   |--- class: e
+|   |--- spore-print-color=green >  0.50
+|   |   |--- class: p

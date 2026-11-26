@@ -1,0 +1,24 @@
+ks.type = "OWL File"
+ks.fileName = "$ontology"
+
+reasoner.type = "closed world reasoner"
+reasoner.sources = { ks }
+
+lp.type = "posNegStandard"
+lp.reasoner = reasoner
+lp.positiveExamples = { $positive }
+lp.negativeExamples = { $negative }
+
+op.type = "rho"
+op.reasoner = reasoner
+op.useNegation = false
+op.useExistsConstructor = false
+op.useAllConstructor = false
+op.useCardinalityRestrictions = false
+
+alg.type = "celoe"
+alg.reasoner = reasoner
+alg.learningProblem = lp
+alg.operator = op
+alg.maxExecutionTimeInSeconds = $seconds
+alg.maxClassExpressionTests = $candidate_limit

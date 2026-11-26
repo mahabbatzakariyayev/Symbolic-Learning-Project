@@ -1,0 +1,6 @@
+expression	StalkRootBulbous or (GillSizeNarrow and (OdorPungent or SporePrintColorWhite))
+expression_length	7
+candidates_tested	19388
+initialization_seconds	51.7470025
+learning_seconds	60.0238495
+evaluation_seconds	4.9196408

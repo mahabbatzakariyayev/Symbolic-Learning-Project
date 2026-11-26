@@ -1,0 +1,775 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rdf:RDF xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+  <owl:Ontology rdf:about="https://example.org/symbolic-learning/mushroom" />
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#CapShapeBell">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#CapShapeConical">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#CapShapeConvex">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#CapShapeFlat">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#CapShapeKnobbed">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#CapShapeSunken">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#CapSurfaceFibrous">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#CapSurfaceGrooves">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#CapSurfaceScaly">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#CapSurfaceSmooth">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#CapColorBrown">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#CapColorBuff">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#CapColorCinnamon">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#CapColorGray">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#CapColorGreen">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#CapColorPink">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#CapColorPurple">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#CapColorRed">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#CapColorWhite">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#CapColorYellow">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#BruisesBruises">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#BruisesNo">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#OdorAlmond">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#OdorAnise">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#OdorCreosote">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#OdorFishy">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#OdorFoul">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#OdorMusty">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#OdorNone">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#OdorPungent">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#OdorSpicy">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#GillAttachmentAttached">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#GillAttachmentDescending">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#GillAttachmentFree">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#GillAttachmentNotched">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#GillSpacingClose">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#GillSpacingCrowded">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#GillSpacingDistant">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#GillSizeBroad">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#GillSizeNarrow">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#GillColorBlack">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#GillColorBrown">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#GillColorBuff">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#GillColorChocolate">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#GillColorGray">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#GillColorGreen">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#GillColorOrange">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#GillColorPink">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#GillColorPurple">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#GillColorRed">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#GillColorWhite">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#GillColorYellow">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#StalkShapeEnlarging">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#StalkShapeTapering">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#StalkRootBulbous">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#StalkRootClub">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#StalkRootCup">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#StalkRootEqual">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#StalkRootRhizomorphs">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#StalkRootRooted">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#StalkSurfaceAboveRingFibrous">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#StalkSurfaceAboveRingScaly">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#StalkSurfaceAboveRingSilky">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#StalkSurfaceAboveRingSmooth">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#StalkSurfaceBelowRingFibrous">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#StalkSurfaceBelowRingScaly">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#StalkSurfaceBelowRingSilky">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#StalkSurfaceBelowRingSmooth">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#StalkColorAboveRingBrown">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#StalkColorAboveRingBuff">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#StalkColorAboveRingCinnamon">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#StalkColorAboveRingGray">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#StalkColorAboveRingOrange">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#StalkColorAboveRingPink">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#StalkColorAboveRingRed">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#StalkColorAboveRingWhite">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#StalkColorAboveRingYellow">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#StalkColorBelowRingBrown">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#StalkColorBelowRingBuff">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#StalkColorBelowRingCinnamon">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#StalkColorBelowRingGray">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#StalkColorBelowRingOrange">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#StalkColorBelowRingPink">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#StalkColorBelowRingRed">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#StalkColorBelowRingWhite">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#StalkColorBelowRingYellow">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#VeilTypePartial">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#VeilTypeUniversal">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#VeilColorBrown">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#VeilColorOrange">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#VeilColorWhite">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#VeilColorYellow">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#RingNumberNone">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#RingNumberOne">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#RingNumberTwo">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#RingTypeCobwebby">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#RingTypeEvanescent">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#RingTypeFlaring">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#RingTypeLarge">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#RingTypeNone">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#RingTypePendant">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#RingTypeSheathing">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#RingTypeZone">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#SporePrintColorBlack">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#SporePrintColorBrown">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#SporePrintColorBuff">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#SporePrintColorChocolate">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#SporePrintColorGreen">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#SporePrintColorOrange">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#SporePrintColorPurple">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#SporePrintColorWhite">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#SporePrintColorYellow">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#PopulationAbundant">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#PopulationClustered">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#PopulationNumerous">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#PopulationScattered">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#PopulationSeveral">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#PopulationSolitary">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#HabitatGrasses">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#HabitatLeaves">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#HabitatMeadows">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#HabitatPaths">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#HabitatUrban">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#HabitatWaste">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/symbolic-learning/mushroom#HabitatWoods">
+    <rdfs:subClassOf rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+  </owl:Class>
+  <owl:NamedIndividual rdf:about="https://example.org/symbolic-learning/mushroom#mushroom_000129">
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#CapShapeConvex" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#CapSurfaceSmooth" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#CapColorWhite" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#BruisesBruises" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#OdorAnise" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillAttachmentFree" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillSpacingClose" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillSizeBroad" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillColorBrown" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkShapeEnlarging" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkRootClub" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkSurfaceAboveRingSmooth" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkSurfaceBelowRingSmooth" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkColorAboveRingWhite" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkColorBelowRingWhite" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#VeilTypePartial" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#VeilColorWhite" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#RingNumberOne" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#RingTypePendant" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#SporePrintColorBlack" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#PopulationNumerous" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#HabitatGrasses" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/symbolic-learning/mushroom#mushroom_000249">
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#CapShapeFlat" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#CapSurfaceScaly" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#CapColorYellow" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#BruisesBruises" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#OdorAnise" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillAttachmentFree" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillSpacingClose" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillSizeBroad" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillColorWhite" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkShapeEnlarging" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkRootRooted" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkSurfaceAboveRingSmooth" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkSurfaceBelowRingScaly" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkColorAboveRingWhite" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkColorBelowRingWhite" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#VeilTypePartial" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#VeilColorWhite" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#RingNumberOne" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#RingTypePendant" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#SporePrintColorBlack" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#PopulationSolitary" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#HabitatPaths" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/symbolic-learning/mushroom#mushroom_000560">
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#CapShapeConvex" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#CapSurfaceScaly" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#CapColorYellow" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#BruisesBruises" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#OdorAlmond" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillAttachmentFree" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillSpacingClose" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillSizeBroad" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillColorGray" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkShapeEnlarging" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkRootClub" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkSurfaceAboveRingSmooth" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkSurfaceBelowRingSmooth" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkColorAboveRingWhite" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkColorBelowRingWhite" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#VeilTypePartial" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#VeilColorWhite" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#RingNumberOne" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#RingTypePendant" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#SporePrintColorBrown" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#PopulationNumerous" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#HabitatMeadows" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/symbolic-learning/mushroom#mushroom_001232">
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#CapShapeFlat" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#CapSurfaceScaly" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#CapColorWhite" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#BruisesBruises" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#OdorPungent" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillAttachmentFree" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillSpacingClose" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillSizeNarrow" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillColorWhite" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkShapeEnlarging" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkRootEqual" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkSurfaceAboveRingSmooth" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkSurfaceBelowRingSmooth" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkColorAboveRingWhite" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkColorBelowRingWhite" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#VeilTypePartial" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#VeilColorWhite" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#RingNumberOne" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#RingTypePendant" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#SporePrintColorBrown" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#PopulationScattered" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#HabitatGrasses" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/symbolic-learning/mushroom#mushroom_001479">
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#CapShapeFlat" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#CapSurfaceScaly" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#CapColorWhite" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#BruisesBruises" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#OdorPungent" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillAttachmentFree" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillSpacingClose" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillSizeNarrow" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillColorPink" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkShapeEnlarging" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkRootEqual" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkSurfaceAboveRingSmooth" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkSurfaceBelowRingSmooth" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkColorAboveRingWhite" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkColorBelowRingWhite" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#VeilTypePartial" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#VeilColorWhite" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#RingNumberOne" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#RingTypePendant" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#SporePrintColorBlack" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#PopulationScattered" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#HabitatGrasses" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/symbolic-learning/mushroom#mushroom_002589">
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#CapShapeFlat" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#CapSurfaceFibrous" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#CapColorBrown" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#BruisesBruises" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#OdorNone" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillAttachmentFree" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillSpacingClose" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillSizeBroad" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillColorWhite" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkShapeTapering" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkRootBulbous" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkSurfaceAboveRingSmooth" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkSurfaceBelowRingSmooth" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkColorAboveRingGray" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkColorBelowRingGray" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#VeilTypePartial" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#VeilColorWhite" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#RingNumberOne" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#RingTypePendant" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#SporePrintColorBrown" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#PopulationSeveral" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#HabitatWoods" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/symbolic-learning/mushroom#mushroom_002623">
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#CapShapeConvex" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#CapSurfaceFibrous" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#CapColorBrown" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#BruisesBruises" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#OdorNone" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillAttachmentFree" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillSpacingClose" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillSizeBroad" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillColorBrown" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkShapeTapering" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkRootBulbous" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkSurfaceAboveRingSmooth" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkSurfaceBelowRingSmooth" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkColorAboveRingWhite" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkColorBelowRingGray" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#VeilTypePartial" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#VeilColorWhite" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#RingNumberOne" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#RingTypePendant" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#SporePrintColorBrown" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#PopulationSolitary" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#HabitatWoods" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/symbolic-learning/mushroom#mushroom_002824">
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#CapShapeFlat" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#CapSurfaceFibrous" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#CapColorBrown" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#BruisesBruises" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#OdorNone" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillAttachmentFree" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillSpacingClose" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillSizeBroad" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillColorPurple" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkShapeTapering" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkRootBulbous" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkSurfaceAboveRingSmooth" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkSurfaceBelowRingSmooth" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkColorAboveRingPink" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkColorBelowRingWhite" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#VeilTypePartial" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#VeilColorWhite" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#RingNumberOne" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#RingTypePendant" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#SporePrintColorBlack" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#PopulationSeveral" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#HabitatWoods" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/symbolic-learning/mushroom#mushroom_002956">
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#CapShapeFlat" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#CapSurfaceFibrous" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#CapColorBrown" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#BruisesBruises" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#OdorNone" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillAttachmentFree" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillSpacingClose" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillSizeBroad" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillColorBrown" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkShapeTapering" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkRootBulbous" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkSurfaceAboveRingSmooth" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkSurfaceBelowRingSmooth" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkColorAboveRingWhite" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkColorBelowRingPink" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#VeilTypePartial" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#VeilColorWhite" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#RingNumberOne" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#RingTypePendant" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#SporePrintColorBrown" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#PopulationSeveral" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#HabitatWoods" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/symbolic-learning/mushroom#mushroom_003024">
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#CapShapeFlat" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#CapSurfaceScaly" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#CapColorRed" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#BruisesBruises" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#OdorNone" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillAttachmentFree" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillSpacingClose" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillSizeBroad" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillColorPurple" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkShapeTapering" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkRootBulbous" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkSurfaceAboveRingSmooth" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkSurfaceBelowRingSmooth" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkColorAboveRingGray" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkColorBelowRingPink" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#VeilTypePartial" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#VeilColorWhite" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#RingNumberOne" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#RingTypePendant" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#SporePrintColorBrown" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#PopulationSeveral" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#HabitatWoods" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/symbolic-learning/mushroom#mushroom_004704">
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#CapShapeConvex" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#CapSurfaceFibrous" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#CapColorYellow" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#BruisesNo" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#OdorFoul" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillAttachmentFree" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillSpacingClose" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillSizeBroad" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillColorGray" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkShapeEnlarging" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkRootBulbous" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkSurfaceAboveRingSilky" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkSurfaceBelowRingSilky" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkColorAboveRingBrown" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkColorBelowRingPink" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#VeilTypePartial" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#VeilColorWhite" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#RingNumberOne" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#RingTypeLarge" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#SporePrintColorChocolate" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#PopulationSolitary" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#HabitatWoods" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/symbolic-learning/mushroom#mushroom_006083">
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#CapShapeFlat" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#CapSurfaceSmooth" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#CapColorBrown" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#BruisesNo" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#OdorSpicy" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillAttachmentFree" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillSpacingClose" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillSizeNarrow" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillColorBuff" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkShapeTapering" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkSurfaceAboveRingSilky" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkSurfaceBelowRingSilky" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkColorAboveRingPink" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkColorBelowRingWhite" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#VeilTypePartial" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#VeilColorWhite" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#RingNumberOne" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#RingTypeEvanescent" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#SporePrintColorWhite" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#PopulationSeveral" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#HabitatLeaves" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/symbolic-learning/mushroom#mushroom_006225">
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#CapShapeKnobbed" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#CapSurfaceScaly" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#CapColorRed" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#BruisesNo" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#OdorFoul" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillAttachmentFree" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillSpacingClose" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillSizeNarrow" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillColorBuff" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkShapeTapering" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkSurfaceAboveRingSilky" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkSurfaceBelowRingSmooth" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkColorAboveRingPink" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkColorBelowRingPink" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#VeilTypePartial" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#VeilColorWhite" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#RingNumberOne" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#RingTypeEvanescent" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#SporePrintColorWhite" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#PopulationSeveral" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#HabitatPaths" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/symbolic-learning/mushroom#mushroom_006749">
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#CapShapeConvex" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#CapSurfaceSmooth" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#CapColorRed" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#BruisesNo" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#OdorFoul" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillAttachmentFree" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillSpacingClose" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillSizeNarrow" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillColorBuff" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkShapeTapering" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkSurfaceAboveRingSmooth" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkSurfaceBelowRingSilky" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkColorAboveRingWhite" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkColorBelowRingWhite" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#VeilTypePartial" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#VeilColorWhite" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#RingNumberOne" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#RingTypeEvanescent" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#SporePrintColorWhite" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#PopulationSeveral" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#HabitatLeaves" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/symbolic-learning/mushroom#mushroom_007328">
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#CapShapeFlat" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#CapSurfaceSmooth" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#CapColorBrown" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#BruisesNo" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#OdorNone" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillAttachmentAttached" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillSpacingClose" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillSizeBroad" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillColorYellow" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkShapeEnlarging" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkSurfaceAboveRingSmooth" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkSurfaceBelowRingSmooth" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkColorAboveRingOrange" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkColorBelowRingOrange" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#VeilTypePartial" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#VeilColorBrown" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#RingNumberOne" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#RingTypePendant" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#SporePrintColorYellow" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#PopulationSeveral" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#HabitatLeaves" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/symbolic-learning/mushroom#mushroom_007688">
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#Mushroom" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#CapShapeKnobbed" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#CapSurfaceScaly" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#CapColorBrown" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#BruisesNo" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#OdorSpicy" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillAttachmentFree" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillSpacingClose" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillSizeNarrow" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#GillColorBuff" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkShapeTapering" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkSurfaceAboveRingSmooth" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkSurfaceBelowRingSilky" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkColorAboveRingWhite" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#StalkColorBelowRingPink" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#VeilTypePartial" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#VeilColorWhite" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#RingNumberOne" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#RingTypeEvanescent" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#SporePrintColorWhite" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#PopulationSeveral" />
+    <rdf:type rdf:resource="https://example.org/symbolic-learning/mushroom#HabitatPaths" />
+  </owl:NamedIndividual>
+</rdf:RDF>

@@ -1,0 +1,86 @@
+0    [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - Initializing component 'ks' of type OWL File ...
+25   [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - ... initialized component 'ks' in 4ms. Status: OK
+72   [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - Initializing component 'reasoner' of type closed world reasoner ...
+8478 [main] INFO  org.dllearner.core.AbstractReasonerComponent  - Loaded reasoner: Pellet (com.clarkparsia.pellet.owlapiv3.PelletReasoner)
+8512 [main] INFO  org.dllearner.reasoning.ClosedWorldReasoner  - Materializing TBox...
+8513 [main] INFO  org.dllearner.reasoning.ClosedWorldReasoner  - materialising concepts
+9738 [main] INFO  org.dllearner.reasoning.ClosedWorldReasoner  - materialising object properties ...
+9739 [main] INFO  org.dllearner.reasoning.ClosedWorldReasoner  - materialising datatype properties
+10310 [main] INFO  org.dllearner.reasoning.ClosedWorldReasoner  - ...TBox materialised in 1796 ms.
+10310 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - ... initialized component 'reasoner' in 10s 238ms. Status: OK
+10510 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - Initializing component 'op' of type rho refinement operator ...
+10790 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - ... initialized component 'op' in 280ms. Status: OK
+11113 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - Initializing component 'lp' of type PosNegLPStandard ...
+11113 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - ... initialized component 'lp' in 0ms. Status: OK
+11370 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - Initializing component 'alg' of type CELOE ...
+11421 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - ... initialized component 'alg' in 50ms. Status: OK
+11730 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - start class:Thing
+12284 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - more accurate (48.25%) class expression found after 176ms: Thing
+12508 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - more accurate (50.25%) class expression found after 778ms: GillAttachmentFree
+15515 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - more accurate (59.50%) class expression found after 3s778ms: GillSpacingClose or StalkShapeEnlarging
+16183 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - more accurate (65.50%) class expression found after 4s452ms: BruisesNo or StalkColorBelowRingWhite
+20327 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - more accurate (67.50%) class expression found after 8s596ms: StalkColorBelowRingWhite or (BruisesNo and GillAttachmentFree)
+20537 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - more accurate (68.25%) class expression found after 8s803ms: BruisesNo or (StalkColorAboveRingWhite and StalkColorBelowRingWhite)
+21733 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - Algorithm terminated successfully (time: 10s 3ms, 9770 descriptions tested, 476 nodes in the search tree).
+
+21733 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - number of retrievals: 9955
+retrieval reasoning time: 1s 706ms ( 0ms per retrieval)
+(complex) subsumption checks: 92 (0 multiple)
+subsumption reasoning time: 158ms ( 1ms per subsumption check)
+overall reasoning time: 1s 864ms
+
+21882 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - solutions:
+1: BruisesNo or (StalkColorAboveRingWhite and StalkColorBelowRingWhite) (pred. acc.: 68.25%, F-measure: 75.24%)
+2: StalkColorBelowRingWhite or (BruisesNo and GillAttachmentFree) (pred. acc.: 67.50%, F-measure: 74.81%)
+3: BruisesNo or (GillSpacingClose and StalkColorBelowRingWhite) (pred. acc.: 67.50%, F-measure: 74.81%)
+4: GillAttachmentFree and (BruisesNo or StalkColorBelowRingWhite) (pred. acc.: 67.50%, F-measure: 74.81%)
+5: BruisesNo or (RingTypePendant and StalkColorBelowRingWhite) (pred. acc.: 66.50%, F-measure: 74.23%)
+6: BruisesNo or StalkColorBelowRingWhite (pred. acc.: 65.50%, F-measure: 73.66%)
+7: StalkColorBelowRingWhite or (BruisesNo and VeilTypePartial) (pred. acc.: 65.50%, F-measure: 73.66%)
+8: BruisesNo or (StalkColorBelowRingWhite and VeilTypePartial) (pred. acc.: 65.50%, F-measure: 73.66%)
+9: BruisesNo or (StalkColorBelowRingWhite and VeilColorWhite) (pred. acc.: 65.50%, F-measure: 73.66%)
+10: BruisesNo or (GillAttachmentFree and StalkColorBelowRingWhite) (pred. acc.: 65.50%, F-measure: 73.66%)
+
+1    [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - Initializing component 'ks' of type OWL File ...
+18   [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - ... initialized component 'ks' in 2ms. Status: OK
+42   [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - Initializing component 'reasoner' of type closed world reasoner ...
+4032 [main] INFO  org.dllearner.core.AbstractReasonerComponent  - Loaded reasoner: Pellet (com.clarkparsia.pellet.owlapiv3.PelletReasoner)
+4032 [main] INFO  org.dllearner.reasoning.ClosedWorldReasoner  - Materializing TBox...
+4032 [main] INFO  org.dllearner.reasoning.ClosedWorldReasoner  - materialising concepts
+4941 [main] INFO  org.dllearner.reasoning.ClosedWorldReasoner  - materialising object properties ...
+4942 [main] INFO  org.dllearner.reasoning.ClosedWorldReasoner  - materialising datatype properties
+5116 [main] INFO  org.dllearner.reasoning.ClosedWorldReasoner  - ...TBox materialised in 1084 ms.
+5117 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - ... initialized component 'reasoner' in 5s 74ms. Status: OK
+5129 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - Initializing component 'op' of type rho refinement operator ...
+5239 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - ... initialized component 'op' in 110ms. Status: OK
+5279 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - Initializing component 'lp' of type PosNegLPStandard ...
+5280 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - ... initialized component 'lp' in 1ms. Status: OK
+5325 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - Initializing component 'alg' of type CELOE ...
+5333 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - ... initialized component 'alg' in 7ms. Status: OK
+5599 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - start class:Thing
+5856 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - more accurate (48.25%) class expression found after 99ms: Thing
+6001 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - more accurate (50.25%) class expression found after 400ms: GillAttachmentFree
+9017 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - more accurate (59.50%) class expression found after 3s403ms: GillSpacingClose or StalkShapeEnlarging
+9439 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - more accurate (65.50%) class expression found after 3s832ms: BruisesNo or StalkColorBelowRingWhite
+12832 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - more accurate (67.50%) class expression found after 7s218ms: StalkColorBelowRingWhite or (BruisesNo and GillAttachmentFree)
+13061 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - more accurate (68.25%) class expression found after 7s446ms: BruisesNo or (StalkColorAboveRingWhite and StalkColorBelowRingWhite)
+15633 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - Algorithm terminated successfully (time: 10s 14ms, 11783 descriptions tested, 900 nodes in the search tree).
+
+15634 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - number of retrievals: 12158
+retrieval reasoning time: 1s 978ms ( 0ms per retrieval)
+(complex) subsumption checks: 92 (0 multiple)
+subsumption reasoning time: 255ms ( 2ms per subsumption check)
+overall reasoning time: 2s 233ms
+
+15697 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - solutions:
+1: BruisesNo or (StalkColorAboveRingWhite and StalkColorBelowRingWhite) (pred. acc.: 68.25%, F-measure: 75.24%)
+2: StalkColorBelowRingWhite or (BruisesNo and GillAttachmentFree) (pred. acc.: 67.50%, F-measure: 74.81%)
+3: BruisesNo or (GillSpacingClose and StalkColorBelowRingWhite) (pred. acc.: 67.50%, F-measure: 74.81%)
+4: GillAttachmentFree and (BruisesNo or StalkColorBelowRingWhite) (pred. acc.: 67.50%, F-measure: 74.81%)
+5: BruisesNo or (RingTypePendant and StalkColorBelowRingWhite) (pred. acc.: 66.50%, F-measure: 74.23%)
+6: BruisesNo or StalkColorBelowRingWhite (pred. acc.: 65.50%, F-measure: 73.66%)
+7: StalkColorBelowRingWhite or (BruisesNo and VeilTypePartial) (pred. acc.: 65.50%, F-measure: 73.66%)
+8: BruisesNo or (StalkColorBelowRingWhite and VeilTypePartial) (pred. acc.: 65.50%, F-measure: 73.66%)
+9: BruisesNo or (StalkColorBelowRingWhite and VeilColorWhite) (pred. acc.: 65.50%, F-measure: 73.66%)
+10: BruisesNo or (GillAttachmentFree and StalkColorBelowRingWhite) (pred. acc.: 65.50%, F-measure: 73.66%)
+

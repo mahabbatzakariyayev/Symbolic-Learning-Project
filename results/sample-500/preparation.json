@@ -1,0 +1,15 @@
+{
+  "seed": 42,
+  "sample_size": 500,
+  "sample_class_distribution": {
+    "e": 259,
+    "p": 241
+  },
+  "fold_count": 5,
+  "smoke": false,
+  "archive_sha256": "face32f32647e0d939f6233f36dd30dd5d619ae9f3f9b8e10bea4ac7e1f60b1a",
+  "preparation_seconds": 0.553171299980022,
+  "python": "3.14.8",
+  "numpy": "2.5.4",
+  "scikit_learn": "1.9.1"
+}

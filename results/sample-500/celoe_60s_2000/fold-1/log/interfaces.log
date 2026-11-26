@@ -1,0 +1,78 @@
+0    [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - Initializing component 'ks' of type OWL File ...
+52   [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - ... initialized component 'ks' in 26ms. Status: OK
+330  [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - Initializing component 'reasoner' of type closed world reasoner ...
+10422 [main] INFO  org.dllearner.core.AbstractReasonerComponent  - Loaded reasoner: Pellet (com.clarkparsia.pellet.owlapiv3.PelletReasoner)
+10426 [main] INFO  org.dllearner.reasoning.ClosedWorldReasoner  - Materializing TBox...
+10426 [main] INFO  org.dllearner.reasoning.ClosedWorldReasoner  - materialising concepts
+10946 [main] INFO  org.dllearner.reasoning.ClosedWorldReasoner  - materialising object properties ...
+10947 [main] INFO  org.dllearner.reasoning.ClosedWorldReasoner  - materialising datatype properties
+11245 [main] INFO  org.dllearner.reasoning.ClosedWorldReasoner  - ...TBox materialised in 819 ms.
+11246 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - ... initialized component 'reasoner' in 10s 916ms. Status: OK
+11253 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - Initializing component 'op' of type rho refinement operator ...
+11264 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - ... initialized component 'op' in 11ms. Status: OK
+11412 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - Initializing component 'lp' of type PosNegLPStandard ...
+11412 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - ... initialized component 'lp' in 0ms. Status: OK
+11432 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - Initializing component 'alg' of type CELOE ...
+11469 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - ... initialized component 'alg' in 37ms. Status: OK
+11561 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - start class:Thing
+11886 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - more accurate (48.25%) class expression found after 89ms: Thing
+11967 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - more accurate (51.50%) class expression found after 405ms: GillAttachmentFree
+14633 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - Algorithm terminated successfully (time: 3s 72ms, 2000 descriptions tested, 291 nodes in the search tree).
+
+14635 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - number of retrievals: 2148
+retrieval reasoning time: 341ms ( 0ms per retrieval)
+(complex) subsumption checks: 26 (0 multiple)
+subsumption reasoning time: 72ms ( 2ms per subsumption check)
+overall reasoning time: 414ms
+
+14658 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - solutions:
+1: GillAttachmentFree (pred. acc.: 51.50%, F-measure: 66.55%)
+2: VeilColorWhite or VeilColorYellow (pred. acc.: 51.50%, F-measure: 66.55%)
+3: GillSizeNarrow or VeilColorWhite (pred. acc.: 51.50%, F-measure: 66.55%)
+4: GillColorWhite or VeilColorWhite (pred. acc.: 51.50%, F-measure: 66.55%)
+5: GillAttachmentFree or VeilTypeUniversal (pred. acc.: 51.50%, F-measure: 66.55%)
+6: GillAttachmentFree or VeilColorYellow (pred. acc.: 51.50%, F-measure: 66.55%)
+7: GillAttachmentFree or VeilColorWhite (pred. acc.: 51.50%, F-measure: 66.55%)
+8: CapSurfaceScaly or VeilColorWhite (pred. acc.: 51.50%, F-measure: 66.55%)
+9: CapColorYellow or VeilColorWhite (pred. acc.: 51.50%, F-measure: 66.55%)
+10: GillAttachmentFree and VeilTypePartial (pred. acc.: 51.50%, F-measure: 66.55%)
+
+0    [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - Initializing component 'ks' of type OWL File ...
+5    [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - ... initialized component 'ks' in 1ms. Status: OK
+29   [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - Initializing component 'reasoner' of type closed world reasoner ...
+6559 [main] INFO  org.dllearner.core.AbstractReasonerComponent  - Loaded reasoner: Pellet (com.clarkparsia.pellet.owlapiv3.PelletReasoner)
+6559 [main] INFO  org.dllearner.reasoning.ClosedWorldReasoner  - Materializing TBox...
+6559 [main] INFO  org.dllearner.reasoning.ClosedWorldReasoner  - materialising concepts
+9988 [main] INFO  org.dllearner.reasoning.ClosedWorldReasoner  - materialising object properties ...
+9989 [main] INFO  org.dllearner.reasoning.ClosedWorldReasoner  - materialising datatype properties
+12168 [main] INFO  org.dllearner.reasoning.ClosedWorldReasoner  - ...TBox materialised in 5609 ms.
+12168 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - ... initialized component 'reasoner' in 12s 138ms. Status: OK
+12409 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - Initializing component 'op' of type rho refinement operator ...
+13625 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - ... initialized component 'op' in 1s 215ms. Status: OK
+15911 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - Initializing component 'lp' of type PosNegLPStandard ...
+16061 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - ... initialized component 'lp' in 0ms. Status: OK
+16794 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - Initializing component 'alg' of type CELOE ...
+17030 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - ... initialized component 'alg' in 236ms. Status: OK
+17599 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - start class:Thing
+18814 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - more accurate (48.25%) class expression found after 455ms: Thing
+20246 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - more accurate (51.50%) class expression found after 2s642ms: GillAttachmentFree
+26146 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - Algorithm terminated successfully (time: 8s 531ms, 2000 descriptions tested, 291 nodes in the search tree).
+
+26146 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - number of retrievals: 2148
+retrieval reasoning time: 1s 201ms ( 0ms per retrieval)
+(complex) subsumption checks: 26 (0 multiple)
+subsumption reasoning time: 45ms ( 1ms per subsumption check)
+overall reasoning time: 1s 246ms
+
+26290 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - solutions:
+1: GillAttachmentFree (pred. acc.: 51.50%, F-measure: 66.55%)
+2: VeilColorWhite or VeilColorYellow (pred. acc.: 51.50%, F-measure: 66.55%)
+3: GillSizeNarrow or VeilColorWhite (pred. acc.: 51.50%, F-measure: 66.55%)
+4: GillColorWhite or VeilColorWhite (pred. acc.: 51.50%, F-measure: 66.55%)
+5: GillAttachmentFree or VeilTypeUniversal (pred. acc.: 51.50%, F-measure: 66.55%)
+6: GillAttachmentFree or VeilColorYellow (pred. acc.: 51.50%, F-measure: 66.55%)
+7: GillAttachmentFree or VeilColorWhite (pred. acc.: 51.50%, F-measure: 66.55%)
+8: CapSurfaceScaly or VeilColorWhite (pred. acc.: 51.50%, F-measure: 66.55%)
+9: CapColorYellow or VeilColorWhite (pred. acc.: 51.50%, F-measure: 66.55%)
+10: GillAttachmentFree and VeilTypePartial (pred. acc.: 51.50%, F-measure: 66.55%)
+

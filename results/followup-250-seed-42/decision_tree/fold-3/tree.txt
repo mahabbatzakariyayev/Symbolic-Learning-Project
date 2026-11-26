@@ -1,0 +1,19 @@
+|--- odor=none <= 0.50
+|   |--- bruises=bruises <= 0.50
+|   |   |--- class: p
+|   |--- bruises=bruises >  0.50
+|   |   |--- odor=pungent <= 0.50
+|   |   |   |--- stalk-surface-below-ring=fibrous <= 0.50
+|   |   |   |   |--- class: e
+|   |   |   |--- stalk-surface-below-ring=fibrous >  0.50
+|   |   |   |   |--- class: p
+|   |   |--- odor=pungent >  0.50
+|   |   |   |--- class: p
+|--- odor=none >  0.50
+|   |--- gill-color=green <= 0.50
+|   |   |--- stalk-color-below-ring=yellow <= 0.50
+|   |   |   |--- class: e
+|   |   |--- stalk-color-below-ring=yellow >  0.50
+|   |   |   |--- class: p
+|   |--- gill-color=green >  0.50
+|   |   |--- class: p

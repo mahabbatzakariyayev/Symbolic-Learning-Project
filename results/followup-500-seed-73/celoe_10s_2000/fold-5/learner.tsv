@@ -1,0 +1,6 @@
+expression	GillSpacingClose or StalkSurfaceAboveRingSmooth
+expression_length	3
+candidates_tested	2000
+initialization_seconds	7.9071156
+learning_seconds	1.3183003
+evaluation_seconds	1.3863545

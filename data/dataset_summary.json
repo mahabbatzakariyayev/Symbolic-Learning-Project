@@ -1,0 +1,414 @@
+{
+  "source": "https://archive.ics.uci.edu/static/public/73/mushroom.zip",
+  "archive_sha256": "face32f32647e0d939f6233f36dd30dd5d619ae9f3f9b8e10bea4ac7e1f60b1a",
+  "rows": 8124,
+  "feature_count": 22,
+  "class_distribution": {
+    "p": 3916,
+    "e": 4208
+  },
+  "features": {
+    "cap-shape": {
+      "categories": {
+        "b": "bell",
+        "c": "conical",
+        "x": "convex",
+        "f": "flat",
+        "k": "knobbed",
+        "s": "sunken"
+      },
+      "counts": {
+        "x": 3656,
+        "b": 452,
+        "s": 32,
+        "f": 3152,
+        "k": 828,
+        "c": 4
+      },
+      "missing": 0
+    },
+    "cap-surface": {
+      "categories": {
+        "f": "fibrous",
+        "g": "grooves",
+        "y": "scaly",
+        "s": "smooth"
+      },
+      "counts": {
+        "s": 2556,
+        "y": 3244,
+        "f": 2320,
+        "g": 4
+      },
+      "missing": 0
+    },
+    "cap-color": {
+      "categories": {
+        "n": "brown",
+        "b": "buff",
+        "c": "cinnamon",
+        "g": "gray",
+        "r": "green",
+        "p": "pink",
+        "u": "purple",
+        "e": "red",
+        "w": "white",
+        "y": "yellow"
+      },
+      "counts": {
+        "n": 2284,
+        "y": 1072,
+        "w": 1040,
+        "g": 1840,
+        "e": 1500,
+        "p": 144,
+        "b": 168,
+        "u": 16,
+        "c": 44,
+        "r": 16
+      },
+      "missing": 0
+    },
+    "bruises": {
+      "categories": {
+        "t": "bruises",
+        "f": "no"
+      },
+      "counts": {
+        "t": 3376,
+        "f": 4748
+      },
+      "missing": 0
+    },
+    "odor": {
+      "categories": {
+        "a": "almond",
+        "l": "anise",
+        "c": "creosote",
+        "y": "fishy",
+        "f": "foul",
+        "m": "musty",
+        "n": "none",
+        "p": "pungent",
+        "s": "spicy"
+      },
+      "counts": {
+        "p": 256,
+        "a": 400,
+        "l": 400,
+        "n": 3528,
+        "f": 2160,
+        "c": 192,
+        "y": 576,
+        "s": 576,
+        "m": 36
+      },
+      "missing": 0
+    },
+    "gill-attachment": {
+      "categories": {
+        "a": "attached",
+        "d": "descending",
+        "f": "free",
+        "n": "notched"
+      },
+      "counts": {
+        "f": 7914,
+        "a": 210
+      },
+      "missing": 0
+    },
+    "gill-spacing": {
+      "categories": {
+        "c": "close",
+        "w": "crowded",
+        "d": "distant"
+      },
+      "counts": {
+        "c": 6812,
+        "w": 1312
+      },
+      "missing": 0
+    },
+    "gill-size": {
+      "categories": {
+        "b": "broad",
+        "n": "narrow"
+      },
+      "counts": {
+        "n": 2512,
+        "b": 5612
+      },
+      "missing": 0
+    },
+    "gill-color": {
+      "categories": {
+        "k": "black",
+        "n": "brown",
+        "b": "buff",
+        "h": "chocolate",
+        "g": "gray",
+        "r": "green",
+        "o": "orange",
+        "p": "pink",
+        "u": "purple",
+        "e": "red",
+        "w": "white",
+        "y": "yellow"
+      },
+      "counts": {
+        "k": 408,
+        "n": 1048,
+        "g": 752,
+        "p": 1492,
+        "w": 1202,
+        "h": 732,
+        "u": 492,
+        "e": 96,
+        "b": 1728,
+        "r": 24,
+        "y": 86,
+        "o": 64
+      },
+      "missing": 0
+    },
+    "stalk-shape": {
+      "categories": {
+        "e": "enlarging",
+        "t": "tapering"
+      },
+      "counts": {
+        "e": 3516,
+        "t": 4608
+      },
+      "missing": 0
+    },
+    "stalk-root": {
+      "categories": {
+        "b": "bulbous",
+        "c": "club",
+        "u": "cup",
+        "e": "equal",
+        "z": "rhizomorphs",
+        "r": "rooted",
+        "?": "missing"
+      },
+      "counts": {
+        "e": 1120,
+        "c": 556,
+        "b": 3776,
+        "r": 192,
+        "?": 2480
+      },
+      "missing": 2480
+    },
+    "stalk-surface-above-ring": {
+      "categories": {
+        "f": "fibrous",
+        "y": "scaly",
+        "k": "silky",
+        "s": "smooth"
+      },
+      "counts": {
+        "s": 5176,
+        "f": 552,
+        "k": 2372,
+        "y": 24
+      },
+      "missing": 0
+    },
+    "stalk-surface-below-ring": {
+      "categories": {
+        "f": "fibrous",
+        "y": "scaly",
+        "k": "silky",
+        "s": "smooth"
+      },
+      "counts": {
+        "s": 4936,
+        "f": 600,
+        "y": 284,
+        "k": 2304
+      },
+      "missing": 0
+    },
+    "stalk-color-above-ring": {
+      "categories": {
+        "n": "brown",
+        "b": "buff",
+        "c": "cinnamon",
+        "g": "gray",
+        "o": "orange",
+        "p": "pink",
+        "e": "red",
+        "w": "white",
+        "y": "yellow"
+      },
+      "counts": {
+        "w": 4464,
+        "g": 576,
+        "p": 1872,
+        "n": 448,
+        "b": 432,
+        "e": 96,
+        "o": 192,
+        "c": 36,
+        "y": 8
+      },
+      "missing": 0
+    },
+    "stalk-color-below-ring": {
+      "categories": {
+        "n": "brown",
+        "b": "buff",
+        "c": "cinnamon",
+        "g": "gray",
+        "o": "orange",
+        "p": "pink",
+        "e": "red",
+        "w": "white",
+        "y": "yellow"
+      },
+      "counts": {
+        "w": 4384,
+        "p": 1872,
+        "g": 576,
+        "b": 432,
+        "n": 512,
+        "e": 96,
+        "y": 24,
+        "o": 192,
+        "c": 36
+      },
+      "missing": 0
+    },
+    "veil-type": {
+      "categories": {
+        "p": "partial",
+        "u": "universal"
+      },
+      "counts": {
+        "p": 8124
+      },
+      "missing": 0
+    },
+    "veil-color": {
+      "categories": {
+        "n": "brown",
+        "o": "orange",
+        "w": "white",
+        "y": "yellow"
+      },
+      "counts": {
+        "w": 7924,
+        "n": 96,
+        "o": 96,
+        "y": 8
+      },
+      "missing": 0
+    },
+    "ring-number": {
+      "categories": {
+        "n": "none",
+        "o": "one",
+        "t": "two"
+      },
+      "counts": {
+        "o": 7488,
+        "t": 600,
+        "n": 36
+      },
+      "missing": 0
+    },
+    "ring-type": {
+      "categories": {
+        "c": "cobwebby",
+        "e": "evanescent",
+        "f": "flaring",
+        "l": "large",
+        "n": "none",
+        "p": "pendant",
+        "s": "sheathing",
+        "z": "zone"
+      },
+      "counts": {
+        "p": 3968,
+        "e": 2776,
+        "l": 1296,
+        "f": 48,
+        "n": 36
+      },
+      "missing": 0
+    },
+    "spore-print-color": {
+      "categories": {
+        "k": "black",
+        "n": "brown",
+        "b": "buff",
+        "h": "chocolate",
+        "r": "green",
+        "o": "orange",
+        "u": "purple",
+        "w": "white",
+        "y": "yellow"
+      },
+      "counts": {
+        "k": 1872,
+        "n": 1968,
+        "u": 48,
+        "h": 1632,
+        "w": 2388,
+        "r": 72,
+        "o": 48,
+        "y": 48,
+        "b": 48
+      },
+      "missing": 0
+    },
+    "population": {
+      "categories": {
+        "a": "abundant",
+        "c": "clustered",
+        "n": "numerous",
+        "s": "scattered",
+        "v": "several",
+        "y": "solitary"
+      },
+      "counts": {
+        "s": 1248,
+        "n": 400,
+        "a": 384,
+        "v": 4040,
+        "y": 1712,
+        "c": 340
+      },
+      "missing": 0
+    },
+    "habitat": {
+      "categories": {
+        "g": "grasses",
+        "l": "leaves",
+        "m": "meadows",
+        "p": "paths",
+        "u": "urban",
+        "w": "waste",
+        "d": "woods"
+      },
+      "counts": {
+        "u": 368,
+        "g": 2148,
+        "m": 292,
+        "d": 3148,
+        "p": 1144,
+        "w": 192,
+        "l": 832
+      },
+      "missing": 0
+    }
+  },
+  "constant_columns": [
+    "veil-type"
+  ],
+  "duplicate_groups": 0,
+  "duplicate_rows_beyond_first": 0
+}

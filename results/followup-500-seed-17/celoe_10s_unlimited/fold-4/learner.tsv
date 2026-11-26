@@ -1,0 +1,6 @@
+expression	OdorCreosote or (GillSpacingClose and VeilColorWhite)
+expression_length	5
+candidates_tested	33753
+initialization_seconds	8.2632343
+learning_seconds	10.0149798
+evaluation_seconds	1.0884618

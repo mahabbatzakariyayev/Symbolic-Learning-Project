@@ -1,0 +1,6 @@
+expression	BruisesNo or (StalkColorAboveRingWhite and StalkColorBelowRingWhite)
+expression_length	5
+candidates_tested	18277
+initialization_seconds	8.7613458
+learning_seconds	10.0147557
+evaluation_seconds	0.9685247

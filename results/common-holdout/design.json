@@ -1,0 +1,22 @@
+{
+  "archive_sha256": "face32f32647e0d939f6233f36dd30dd5d619ae9f3f9b8e10bea4ac7e1f60b1a",
+  "excluded_run_manifests": [
+    "sample-500",
+    "smoke-80",
+    "review-smoke-80",
+    "followup-250-seed-42",
+    "followup-500-seed-17",
+    "followup-500-seed-42",
+    "followup-500-seed-73",
+    "followup-1000-seed-42"
+  ],
+  "excluded_unique_rows": 1831,
+  "holdout_rows": 6293,
+  "holdout_class_counts": {
+    "p": 3031,
+    "e": 3262
+  },
+  "saved_celoe_fits": 70,
+  "distinct_expressions": 11,
+  "matched_tree_fits": 2
+}

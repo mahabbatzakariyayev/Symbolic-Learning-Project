@@ -1,0 +1,41 @@
+0    [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - Initializing component 'ks' of type OWL File ...
+6    [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - ... initialized component 'ks' in 1ms. Status: OK
+14   [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - Initializing component 'reasoner' of type closed world reasoner ...
+3041 [main] INFO  org.dllearner.core.AbstractReasonerComponent  - Loaded reasoner: Pellet (com.clarkparsia.pellet.owlapiv3.PelletReasoner)
+3079 [main] INFO  org.dllearner.reasoning.ClosedWorldReasoner  - Materializing TBox...
+3079 [main] INFO  org.dllearner.reasoning.ClosedWorldReasoner  - materialising concepts
+3385 [main] INFO  org.dllearner.reasoning.ClosedWorldReasoner  - materialising object properties ...
+3386 [main] INFO  org.dllearner.reasoning.ClosedWorldReasoner  - materialising datatype properties
+3457 [main] INFO  org.dllearner.reasoning.ClosedWorldReasoner  - ...TBox materialised in 376 ms.
+3457 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - ... initialized component 'reasoner' in 3s 442ms. Status: OK
+3475 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - Initializing component 'op' of type rho refinement operator ...
+3537 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - ... initialized component 'op' in 62ms. Status: OK
+3571 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - Initializing component 'lp' of type PosNegLPStandard ...
+3575 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - ... initialized component 'lp' in 2ms. Status: OK
+3614 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - Initializing component 'alg' of type CELOE ...
+3626 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - ... initialized component 'alg' in 12ms. Status: OK
+3679 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - start class:Thing
+3811 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - more accurate (48.25%) class expression found after 61ms: Thing
+3904 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - more accurate (51.50%) class expression found after 224ms: VeilColorWhite
+4391 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - more accurate (56.50%) class expression found after 709ms: GillSpacingClose or StalkSurfaceBelowRingSmooth
+4522 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - more accurate (56.75%) class expression found after 837ms: GillSpacingClose or StalkSurfaceAboveRingSmooth
+4639 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - Algorithm terminated successfully (time: 958ms, 2000 descriptions tested, 386 nodes in the search tree).
+
+4639 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - number of retrievals: 2149
+retrieval reasoning time: 150ms ( 0ms per retrieval)
+(complex) subsumption checks: 28 (0 multiple)
+subsumption reasoning time: 8ms ( 0ms per subsumption check)
+overall reasoning time: 158ms
+
+4654 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - solutions:
+1: GillSpacingClose or StalkSurfaceAboveRingSmooth (pred. acc.: 56.75%, F-measure: 69.05%)
+2: GillSpacingClose or StalkSurfaceBelowRingSmooth (pred. acc.: 56.50%, F-measure: 68.93%)
+3: VeilColorWhite (pred. acc.: 51.50%, F-measure: 66.55%)
+4: VeilColorWhite or VeilTypeUniversal (pred. acc.: 51.50%, F-measure: 66.55%)
+5: VeilColorWhite or VeilColorYellow (pred. acc.: 51.50%, F-measure: 66.55%)
+6: CapColorPink or VeilColorWhite (pred. acc.: 51.50%, F-measure: 66.55%)
+7: CapColorGreen or VeilColorWhite (pred. acc.: 51.50%, F-measure: 66.55%)
+8: CapColorGray or VeilColorWhite (pred. acc.: 51.50%, F-measure: 66.55%)
+9: CapColorCinnamon or VeilColorWhite (pred. acc.: 51.50%, F-measure: 66.55%)
+10: CapColorBuff or VeilColorWhite (pred. acc.: 51.50%, F-measure: 66.55%)
+

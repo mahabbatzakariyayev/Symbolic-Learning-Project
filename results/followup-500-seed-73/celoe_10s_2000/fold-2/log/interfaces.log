@@ -1,0 +1,41 @@
+0    [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - Initializing component 'ks' of type OWL File ...
+3    [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - ... initialized component 'ks' in 1ms. Status: OK
+10   [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - Initializing component 'reasoner' of type closed world reasoner ...
+2269 [main] INFO  org.dllearner.core.AbstractReasonerComponent  - Loaded reasoner: Pellet (com.clarkparsia.pellet.owlapiv3.PelletReasoner)
+2309 [main] INFO  org.dllearner.reasoning.ClosedWorldReasoner  - Materializing TBox...
+2309 [main] INFO  org.dllearner.reasoning.ClosedWorldReasoner  - materialising concepts
+2767 [main] INFO  org.dllearner.reasoning.ClosedWorldReasoner  - materialising object properties ...
+2768 [main] INFO  org.dllearner.reasoning.ClosedWorldReasoner  - materialising datatype properties
+2938 [main] INFO  org.dllearner.reasoning.ClosedWorldReasoner  - ...TBox materialised in 629 ms.
+2939 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - ... initialized component 'reasoner' in 2s 928ms. Status: OK
+2944 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - Initializing component 'op' of type rho refinement operator ...
+2953 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - ... initialized component 'op' in 9ms. Status: OK
+2976 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - Initializing component 'lp' of type PosNegLPStandard ...
+2977 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - ... initialized component 'lp' in 0ms. Status: OK
+3009 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - Initializing component 'alg' of type CELOE ...
+3017 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - ... initialized component 'alg' in 8ms. Status: OK
+3076 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - start class:Thing
+3244 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - more accurate (48.25%) class expression found after 83ms: Thing
+3456 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - more accurate (49.75%) class expression found after 384ms: VeilColorWhite
+4196 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - more accurate (54.00%) class expression found after 1s122ms: GillSpacingClose or StalkSurfaceBelowRingSmooth
+4427 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - more accurate (54.75%) class expression found after 1s355ms: GillSpacingClose or StalkSurfaceAboveRingSmooth
+4514 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - Algorithm terminated successfully (time: 1s 441ms, 2000 descriptions tested, 402 nodes in the search tree).
+
+4514 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - number of retrievals: 2151
+retrieval reasoning time: 217ms ( 0ms per retrieval)
+(complex) subsumption checks: 18 (0 multiple)
+subsumption reasoning time: 5ms ( 0ms per subsumption check)
+overall reasoning time: 222ms
+
+4545 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - solutions:
+1: GillSpacingClose or StalkSurfaceAboveRingSmooth (pred. acc.: 54.75%, F-measure: 68.08%)
+2: GillSpacingClose or StalkSurfaceBelowRingSmooth (pred. acc.: 54.00%, F-measure: 67.72%)
+3: RingNumberOne or StalkSurfaceBelowRingSmooth (pred. acc.: 50.50%, F-measure: 66.10%)
+4: RingNumberOne or StalkSurfaceAboveRingSmooth (pred. acc.: 50.25%, F-measure: 65.98%)
+5: VeilColorWhite (pred. acc.: 49.75%, F-measure: 65.76%)
+6: GillAttachmentFree (pred. acc.: 49.75%, F-measure: 65.76%)
+7: VeilColorWhite or VeilTypeUniversal (pred. acc.: 49.75%, F-measure: 65.76%)
+8: VeilColorWhite or VeilColorYellow (pred. acc.: 49.75%, F-measure: 65.76%)
+9: GillAttachmentFree or VeilTypeUniversal (pred. acc.: 49.75%, F-measure: 65.76%)
+10: GillAttachmentFree or VeilColorYellow (pred. acc.: 49.75%, F-measure: 65.76%)
+

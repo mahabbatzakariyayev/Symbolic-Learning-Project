@@ -1,0 +1,23 @@
+{
+  "model": "majority",
+  "fold": 5,
+  "initialization_seconds": 0.0028509999392554164,
+  "learning_seconds": 0.00024880003184080124,
+  "evaluation_seconds": 8.290004916489124e-05,
+  "train_accuracy": 0.52,
+  "train_precision": 0.0,
+  "train_recall": 0.0,
+  "train_f1": 0.0,
+  "train_tn": 104,
+  "train_fp": 0,
+  "train_fn": 96,
+  "train_tp": 0,
+  "test_accuracy": 0.5,
+  "test_precision": 0.0,
+  "test_recall": 0.0,
+  "test_f1": 0.0,
+  "test_tn": 25,
+  "test_fp": 0,
+  "test_fn": 25,
+  "test_tp": 0
+}

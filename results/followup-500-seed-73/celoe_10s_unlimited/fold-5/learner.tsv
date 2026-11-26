@@ -1,0 +1,6 @@
+expression	(GillSizeNarrow and GillSpacingClose) or (StalkRootBulbous and (SporePrintColorChocolate or StalkShapeEnlarging))
+expression_length	9
+candidates_tested	32078
+initialization_seconds	7.3353675
+learning_seconds	10.0106398
+evaluation_seconds	1.5239753

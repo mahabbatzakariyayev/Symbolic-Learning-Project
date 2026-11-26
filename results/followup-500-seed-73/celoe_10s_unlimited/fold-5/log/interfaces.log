@@ -1,0 +1,48 @@
+0    [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - Initializing component 'ks' of type OWL File ...
+3    [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - ... initialized component 'ks' in 1ms. Status: OK
+10   [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - Initializing component 'reasoner' of type closed world reasoner ...
+2120 [main] INFO  org.dllearner.core.AbstractReasonerComponent  - Loaded reasoner: Pellet (com.clarkparsia.pellet.owlapiv3.PelletReasoner)
+2133 [main] INFO  org.dllearner.reasoning.ClosedWorldReasoner  - Materializing TBox...
+2133 [main] INFO  org.dllearner.reasoning.ClosedWorldReasoner  - materialising concepts
+2610 [main] INFO  org.dllearner.reasoning.ClosedWorldReasoner  - materialising object properties ...
+2610 [main] INFO  org.dllearner.reasoning.ClosedWorldReasoner  - materialising datatype properties
+2682 [main] INFO  org.dllearner.reasoning.ClosedWorldReasoner  - ...TBox materialised in 549 ms.
+2683 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - ... initialized component 'reasoner' in 2s 673ms. Status: OK
+2689 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - Initializing component 'op' of type rho refinement operator ...
+2721 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - ... initialized component 'op' in 32ms. Status: OK
+2745 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - Initializing component 'lp' of type PosNegLPStandard ...
+2746 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - ... initialized component 'lp' in 1ms. Status: OK
+2798 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - Initializing component 'alg' of type CELOE ...
+2805 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - ... initialized component 'alg' in 7ms. Status: OK
+2887 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - start class:Thing
+3053 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - more accurate (48.00%) class expression found after 46ms: Thing
+3154 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - more accurate (49.75%) class expression found after 267ms: VeilColorWhite
+3999 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - more accurate (53.50%) class expression found after 1s110ms: GillSpacingClose or StalkSurfaceBelowRingSmooth
+4117 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - more accurate (55.00%) class expression found after 1s230ms: GillSpacingClose or StalkSurfaceAboveRingSmooth
+4255 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - more accurate (57.75%) class expression found after 1s367ms: GillSpacingClose or StalkShapeEnlarging
+4392 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - more accurate (71.75%) class expression found after 1s504ms: GillSizeNarrow or StalkRootBulbous
+7724 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - more accurate (72.25%) class expression found after 4s836ms: StalkRootBulbous or (GillSizeNarrow and (SporePrintColorWhite or StalkSurfaceBelowRingSmooth))
+8676 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - more accurate (73.75%) class expression found after 5s788ms: StalkRootBulbous or (GillSizeNarrow and (OdorPungent or SporePrintColorWhite))
+10483 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - more accurate (87.50%) class expression found after 7s595ms: GillSizeNarrow or (StalkRootBulbous and (StalkColorBelowRingWhite or StalkSurfaceBelowRingSilky))
+10795 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - more accurate (95.25%) class expression found after 7s907ms: GillSizeNarrow or (StalkRootBulbous and (SporePrintColorChocolate or StalkShapeEnlarging))
+10881 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - more accurate (96.75%) class expression found after 7s993ms: (GillSizeNarrow and GillSpacingClose) or (StalkRootBulbous and (SporePrintColorChocolate or StalkShapeEnlarging))
+12887 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - Algorithm terminated successfully (time: 10s 0ms, 32078 descriptions tested, 2821 nodes in the search tree).
+
+12887 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - number of retrievals: 32372
+retrieval reasoning time: 2s 431ms ( 0ms per retrieval)
+(complex) subsumption checks: 816 (0 multiple)
+subsumption reasoning time: 103ms ( 0ms per subsumption check)
+overall reasoning time: 2s 535ms
+
+12897 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - solutions:
+1: (GillSizeNarrow and GillSpacingClose) or (StalkRootBulbous and (SporePrintColorChocolate or StalkShapeEnlarging)) (pred. acc.: 96.75%, F-measure: 96.73%)
+2: (GillSizeNarrow and GillSpacingClose) or (StalkRootBulbous and (OdorFoul or StalkShapeEnlarging)) (pred. acc.: 96.75%, F-measure: 96.73%)
+3: GillSizeNarrow or (StalkRootBulbous and (SporePrintColorChocolate or SporePrintColorGreen)) (pred. acc.: 96.00%, F-measure: 96.00%)
+4: GillSizeNarrow or (StalkRootBulbous and (OdorFoul or SporePrintColorGreen)) (pred. acc.: 96.00%, F-measure: 96.00%)
+5: (GillSizeNarrow and VeilColorWhite) or (StalkRootBulbous and (SporePrintColorChocolate or SporePrintColorGreen)) (pred. acc.: 96.00%, F-measure: 96.00%)
+6: (GillSizeNarrow and RingNumberOne) or (StalkRootBulbous and (SporePrintColorChocolate or SporePrintColorGreen)) (pred. acc.: 96.00%, F-measure: 96.00%)
+7: (GillSizeNarrow and GillSpacingClose) or (StalkRootBulbous and (CapSurfaceSmooth or StalkShapeEnlarging)) (pred. acc.: 96.00%, F-measure: 96.00%)
+8: (GillAttachmentFree and GillSizeNarrow) or (StalkRootBulbous and (SporePrintColorChocolate or SporePrintColorGreen)) (pred. acc.: 96.00%, F-measure: 96.00%)
+9: GillSizeNarrow or (StalkRootBulbous and (SporePrintColorChocolate or (SporePrintColorGreen and StalkShapeEnlarging))) (pred. acc.: 96.00%, F-measure: 96.00%)
+10: GillSizeNarrow or (StalkRootBulbous and (OdorFoul or (SporePrintColorGreen and StalkShapeEnlarging))) (pred. acc.: 96.00%, F-measure: 96.00%)
+

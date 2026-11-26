@@ -1,0 +1,50 @@
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.apache.jena.ext.com.google.common.cache.Striped64 (file:/C:/Users/mahabbat.zakariyayev/Desktop/Symbolic%20Learning/.tools/dllearner-1.5.0/lib/jena-shaded-guava-3.16.0.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.jena.ext.com.google.common.cache.Striped64
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+Initializing component 'ks' of type OWL File ...
+... initialized component 'ks' in 1ms. Status: OK
+Initializing component 'reasoner' of type closed world reasoner ...
+Loaded reasoner: Pellet (com.clarkparsia.pellet.owlapiv3.PelletReasoner)
+Materializing TBox...
+materialising concepts
+[.....] 0%[.....] 0%[.....] 1%[.....] 2%[.....] 3%[.....] 3%[.....] 4%[.....] 5%[.....] 6%[.....] 7%[.....] 7%[.....] 8%[.....] 9%[.....] 10%[.....] 11%[.....] 11%[.....] 12%[.....] 13%[.....] 14%[.....] 15%[.....] 15%[.....] 16%[.....] 17%[.....] 18%[.....] 19%[.....] 19%[=....] 20%[=....] 21%[=....] 22%[=....] 23%[=....] 23%[=....] 24%[=....] 25%[=....] 26%[=....] 26%[=....] 27%[=....] 28%[=....] 29%[=....] 30%[=....] 30%[=....] 31%[=....] 32%[=....] 33%[=....] 34%[=....] 34%[=....] 35%[=....] 36%[=....] 37%[=....] 38%[=....] 38%[=....] 39%[==...] 40%[==...] 41%[==...] 42%[==...] 42%[==...] 43%[==...] 44%[==...] 45%[==...] 46%[==...] 46%[==...] 47%[==...] 48%[==...] 49%[==...] 50%[==...] 50%[==...] 51%[==...] 52%[==...] 53%[==...] 53%[==...] 54%[==...] 55%[==...] 56%[==...] 57%[==...] 57%[==...] 58%[==...] 59%[===..] 60%[===..] 61%[===..] 61%[===..] 62%[===..] 63%[===..] 64%[===..] 65%[===..] 65%[===..] 66%[===..] 67%[===..] 68%[===..] 69%[===..] 69%[===..] 70%[===..] 71%[===..] 72%[===..] 73%[===..] 73%[===..] 74%[===..] 75%[===..] 76%[===..] 76%[===..] 77%[===..] 78%[===..] 79%[====.] 80%[====.] 80%[====.] 81%[====.] 82%[====.] 83%[====.] 84%[====.] 84%[====.] 85%[====.] 86%[====.] 87%[====.] 88%[====.] 88%[====.] 89%[====.] 90%[====.] 91%[====.] 92%[====.] 92%[====.] 93%[====.] 94%[====.] 95%[====.] 96%[====.] 96%[====.] 97%[====.] 98%[====.] 99%materialising object properties ...
+materialising datatype properties
+...TBox materialised in 743 ms.
+... initialized component 'reasoner' in 2s 958ms. Status: OK
+Initializing component 'op' of type rho refinement operator ...
+... initialized component 'op' in 24ms. Status: OK
+Initializing component 'lp' of type PosNegLPStandard ...
+... initialized component 'lp' in 0ms. Status: OK
+Initializing component 'alg' of type CELOE ...
+... initialized component 'alg' in 7ms. Status: OK
+start class:Thing
+more accurate (48.25%) class expression found after 48ms: Thing
+more accurate (51.00%) class expression found after 394ms: VeilColorWhite
+more accurate (56.75%) class expression found after 1s153ms: GillSpacingClose or StalkSurfaceBelowRingSmooth
+more accurate (59.25%) class expression found after 1s403ms: GillSpacingClose or StalkShapeEnlarging
+more accurate (77.25%) class expression found after 1s522ms: GillSizeNarrow or StalkRootBulbous
+more accurate (77.50%) class expression found after 4s603ms: StalkRootBulbous or (GillSizeNarrow and (StalkSurfaceBelowRingSilky or StalkSurfaceBelowRingSmooth))
+more accurate (78.50%) class expression found after 4s867ms: StalkRootBulbous or (GillSizeNarrow and (OdorPungent or StalkShapeTapering))
+more accurate (97.50%) class expression found after 7s604ms: GillSizeNarrow or (StalkRootBulbous and (CapSurfaceSmooth or StalkSurfaceBelowRingSilky))
+more accurate (98.00%) class expression found after 8s384ms: (GillSizeNarrow and GillSpacingClose) or (StalkRootBulbous and (SporePrintColorChocolate or StalkShapeEnlarging))
+Algorithm terminated successfully (time: 10s 1ms, 31523 descriptions tested, 2846 nodes in the search tree).
+
+number of retrievals: 31789
+retrieval reasoning time: 2s 577ms ( 0ms per retrieval)
+(complex) subsumption checks: 454 (0 multiple)
+subsumption reasoning time: 76ms ( 0ms per subsumption check)
+overall reasoning time: 2s 653ms
+
+solutions:
+1: (GillSizeNarrow and GillSpacingClose) or (StalkRootBulbous and (SporePrintColorChocolate or StalkShapeEnlarging)) (pred. acc.: 98.00%, F-measure: 97.97%)
+2: (GillSizeNarrow and GillSpacingClose) or (StalkRootBulbous and (OdorFoul or StalkShapeEnlarging)) (pred. acc.: 98.00%, F-measure: 97.97%)
+3: GillSizeNarrow or (StalkRootBulbous and (SporePrintColorChocolate or StalkShapeEnlarging)) (pred. acc.: 97.50%, F-measure: 97.47%)
+4: GillSizeNarrow or (StalkRootBulbous and (SporePrintColorChocolate or SporePrintColorGreen)) (pred. acc.: 97.50%, F-measure: 97.47%)
+5: GillSizeNarrow or (StalkRootBulbous and (OdorFoul or StalkShapeEnlarging)) (pred. acc.: 97.50%, F-measure: 97.47%)
+6: GillSizeNarrow or (StalkRootBulbous and (OdorFoul or SporePrintColorGreen)) (pred. acc.: 97.50%, F-measure: 97.47%)
+7: GillSizeNarrow or (StalkRootBulbous and (CapSurfaceSmooth or StalkSurfaceBelowRingSilky)) (pred. acc.: 97.50%, F-measure: 97.47%)
+8: GillSizeNarrow or (StalkRootBulbous and (CapSurfaceSmooth or StalkSurfaceAboveRingSilky)) (pred. acc.: 97.50%, F-measure: 97.47%)
+9: GillSizeNarrow or (StalkRootBulbous and (CapSurfaceSmooth or StalkShapeEnlarging)) (pred. acc.: 97.50%, F-measure: 97.47%)
+10: GillSizeNarrow or (StalkRootBulbous and (CapColorWhite or SporePrintColorChocolate)) (pred. acc.: 97.50%, F-measure: 97.47%)
+

@@ -1,0 +1,41 @@
+0    [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - Initializing component 'ks' of type OWL File ...
+3    [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - ... initialized component 'ks' in 0ms. Status: OK
+12   [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - Initializing component 'reasoner' of type closed world reasoner ...
+2210 [main] INFO  org.dllearner.core.AbstractReasonerComponent  - Loaded reasoner: Pellet (com.clarkparsia.pellet.owlapiv3.PelletReasoner)
+2239 [main] INFO  org.dllearner.reasoning.ClosedWorldReasoner  - Materializing TBox...
+2239 [main] INFO  org.dllearner.reasoning.ClosedWorldReasoner  - materialising concepts
+2603 [main] INFO  org.dllearner.reasoning.ClosedWorldReasoner  - materialising object properties ...
+2605 [main] INFO  org.dllearner.reasoning.ClosedWorldReasoner  - materialising datatype properties
+2698 [main] INFO  org.dllearner.reasoning.ClosedWorldReasoner  - ...TBox materialised in 459 ms.
+2698 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - ... initialized component 'reasoner' in 2s 685ms. Status: OK
+2703 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - Initializing component 'op' of type rho refinement operator ...
+2714 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - ... initialized component 'op' in 11ms. Status: OK
+2782 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - Initializing component 'lp' of type PosNegLPStandard ...
+2784 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - ... initialized component 'lp' in 1ms. Status: OK
+2842 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - Initializing component 'alg' of type CELOE ...
+2849 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - ... initialized component 'alg' in 7ms. Status: OK
+2911 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - start class:Thing
+3005 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - more accurate (48.00%) class expression found after 47ms: Thing
+3155 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - more accurate (49.75%) class expression found after 243ms: VeilColorWhite
+3895 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - more accurate (53.50%) class expression found after 982ms: GillSpacingClose or StalkSurfaceBelowRingSmooth
+4101 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - more accurate (55.00%) class expression found after 1s165ms: GillSpacingClose or StalkSurfaceAboveRingSmooth
+4181 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - Algorithm terminated successfully (time: 1s 270ms, 2000 descriptions tested, 402 nodes in the search tree).
+
+4197 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - number of retrievals: 2150
+retrieval reasoning time: 184ms ( 0ms per retrieval)
+(complex) subsumption checks: 16 (0 multiple)
+subsumption reasoning time: 13ms ( 0ms per subsumption check)
+overall reasoning time: 197ms
+
+4228 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - solutions:
+1: GillSpacingClose or StalkSurfaceAboveRingSmooth (pred. acc.: 55.00%, F-measure: 68.09%)
+2: GillSpacingClose or StalkSurfaceBelowRingSmooth (pred. acc.: 53.50%, F-measure: 67.37%)
+3: RingNumberOne or StalkSurfaceAboveRingSmooth (pred. acc.: 50.50%, F-measure: 65.98%)
+4: VeilColorWhite (pred. acc.: 49.75%, F-measure: 65.64%)
+5: GillAttachmentFree (pred. acc.: 49.75%, F-measure: 65.64%)
+6: VeilColorWhite or VeilTypeUniversal (pred. acc.: 49.75%, F-measure: 65.64%)
+7: VeilColorWhite or VeilColorYellow (pred. acc.: 49.75%, F-measure: 65.64%)
+8: GillAttachmentFree or VeilTypeUniversal (pred. acc.: 49.75%, F-measure: 65.64%)
+9: GillAttachmentFree or VeilColorYellow (pred. acc.: 49.75%, F-measure: 65.64%)
+10: BruisesBruises or VeilColorWhite (pred. acc.: 49.75%, F-measure: 65.64%)
+

@@ -1,0 +1,6 @@
+expression	GillSizeNarrow or (StalkRootBulbous and (SporePrintColorChocolate or SporePrintColorGreen))
+expression_length	7
+candidates_tested	33934
+initialization_seconds	7.8636765
+learning_seconds	10.0128408
+evaluation_seconds	0.8945256

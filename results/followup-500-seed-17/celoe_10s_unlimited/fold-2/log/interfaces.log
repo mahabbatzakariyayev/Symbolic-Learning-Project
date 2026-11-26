@@ -1,0 +1,46 @@
+0    [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - Initializing component 'ks' of type OWL File ...
+4    [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - ... initialized component 'ks' in 1ms. Status: OK
+10   [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - Initializing component 'reasoner' of type closed world reasoner ...
+2221 [main] INFO  org.dllearner.core.AbstractReasonerComponent  - Loaded reasoner: Pellet (com.clarkparsia.pellet.owlapiv3.PelletReasoner)
+2226 [main] INFO  org.dllearner.reasoning.ClosedWorldReasoner  - Materializing TBox...
+2226 [main] INFO  org.dllearner.reasoning.ClosedWorldReasoner  - materialising concepts
+2918 [main] INFO  org.dllearner.reasoning.ClosedWorldReasoner  - materialising object properties ...
+2920 [main] INFO  org.dllearner.reasoning.ClosedWorldReasoner  - materialising datatype properties
+2969 [main] INFO  org.dllearner.reasoning.ClosedWorldReasoner  - ...TBox materialised in 743 ms.
+2969 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - ... initialized component 'reasoner' in 2s 958ms. Status: OK
+2975 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - Initializing component 'op' of type rho refinement operator ...
+2999 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - ... initialized component 'op' in 24ms. Status: OK
+3111 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - Initializing component 'lp' of type PosNegLPStandard ...
+3112 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - ... initialized component 'lp' in 0ms. Status: OK
+3150 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - Initializing component 'alg' of type CELOE ...
+3157 [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - ... initialized component 'alg' in 7ms. Status: OK
+3204 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - start class:Thing
+3420 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - more accurate (48.25%) class expression found after 48ms: Thing
+3599 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - more accurate (51.00%) class expression found after 394ms: VeilColorWhite
+4359 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - more accurate (56.75%) class expression found after 1s153ms: GillSpacingClose or StalkSurfaceBelowRingSmooth
+4607 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - more accurate (59.25%) class expression found after 1s403ms: GillSpacingClose or StalkShapeEnlarging
+4726 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - more accurate (77.25%) class expression found after 1s522ms: GillSizeNarrow or StalkRootBulbous
+7808 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - more accurate (77.50%) class expression found after 4s603ms: StalkRootBulbous or (GillSizeNarrow and (StalkSurfaceBelowRingSilky or StalkSurfaceBelowRingSmooth))
+8071 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - more accurate (78.50%) class expression found after 4s867ms: StalkRootBulbous or (GillSizeNarrow and (OdorPungent or StalkShapeTapering))
+10814 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - more accurate (97.50%) class expression found after 7s604ms: GillSizeNarrow or (StalkRootBulbous and (CapSurfaceSmooth or StalkSurfaceBelowRingSilky))
+11589 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - more accurate (98.00%) class expression found after 8s384ms: (GillSizeNarrow and GillSpacingClose) or (StalkRootBulbous and (SporePrintColorChocolate or StalkShapeEnlarging))
+13206 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - Algorithm terminated successfully (time: 10s 1ms, 31523 descriptions tested, 2846 nodes in the search tree).
+
+13206 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - number of retrievals: 31789
+retrieval reasoning time: 2s 577ms ( 0ms per retrieval)
+(complex) subsumption checks: 454 (0 multiple)
+subsumption reasoning time: 76ms ( 0ms per subsumption check)
+overall reasoning time: 2s 653ms
+
+13215 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - solutions:
+1: (GillSizeNarrow and GillSpacingClose) or (StalkRootBulbous and (SporePrintColorChocolate or StalkShapeEnlarging)) (pred. acc.: 98.00%, F-measure: 97.97%)
+2: (GillSizeNarrow and GillSpacingClose) or (StalkRootBulbous and (OdorFoul or StalkShapeEnlarging)) (pred. acc.: 98.00%, F-measure: 97.97%)
+3: GillSizeNarrow or (StalkRootBulbous and (SporePrintColorChocolate or StalkShapeEnlarging)) (pred. acc.: 97.50%, F-measure: 97.47%)
+4: GillSizeNarrow or (StalkRootBulbous and (SporePrintColorChocolate or SporePrintColorGreen)) (pred. acc.: 97.50%, F-measure: 97.47%)
+5: GillSizeNarrow or (StalkRootBulbous and (OdorFoul or StalkShapeEnlarging)) (pred. acc.: 97.50%, F-measure: 97.47%)
+6: GillSizeNarrow or (StalkRootBulbous and (OdorFoul or SporePrintColorGreen)) (pred. acc.: 97.50%, F-measure: 97.47%)
+7: GillSizeNarrow or (StalkRootBulbous and (CapSurfaceSmooth or StalkSurfaceBelowRingSilky)) (pred. acc.: 97.50%, F-measure: 97.47%)
+8: GillSizeNarrow or (StalkRootBulbous and (CapSurfaceSmooth or StalkSurfaceAboveRingSilky)) (pred. acc.: 97.50%, F-measure: 97.47%)
+9: GillSizeNarrow or (StalkRootBulbous and (CapSurfaceSmooth or StalkShapeEnlarging)) (pred. acc.: 97.50%, F-measure: 97.47%)
+10: GillSizeNarrow or (StalkRootBulbous and (CapColorWhite or SporePrintColorChocolate)) (pred. acc.: 97.50%, F-measure: 97.47%)
+

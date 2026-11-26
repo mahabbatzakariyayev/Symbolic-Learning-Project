@@ -1,0 +1,6 @@
+expression	(BruisesNo and GillAttachmentFree) or (StalkColorAboveRingWhite and StalkColorBelowRingWhite)
+expression_length	7
+candidates_tested	70692
+initialization_seconds	6.7736849
+learning_seconds	10.0101764
+evaluation_seconds	0.4341798
