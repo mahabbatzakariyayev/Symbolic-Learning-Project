@@ -1,0 +1,12 @@
+{
+  "reference_run": "sample-500",
+  "archive_sha256": "face32f32647e0d939f6233f36dd30dd5d619ae9f3f9b8e10bea4ac7e1f60b1a",
+  "seed": 42,
+  "fold_count": 5,
+  "training_rows_per_fold": 200,
+  "test_rows_per_fold": 100,
+  "candidate_limit": 10000,
+  "time_ceiling_seconds": 120,
+  "jobs": 1,
+  "nested_sampling_seed": "42 + fold"
+}

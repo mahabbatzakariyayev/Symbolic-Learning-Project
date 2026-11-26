@@ -1,0 +1,22 @@
+|--- odor=none <= 0.50
+|   |--- bruises=no <= 0.50
+|   |   |--- habitat=urban <= 0.50
+|   |   |   |--- stalk-root=equal <= 0.50
+|   |   |   |   |--- odor=foul <= 0.50
+|   |   |   |   |   |--- class: e
+|   |   |   |   |--- odor=foul >  0.50
+|   |   |   |   |   |--- class: p
+|   |   |   |--- stalk-root=equal >  0.50
+|   |   |   |   |--- class: p
+|   |   |--- habitat=urban >  0.50
+|   |   |   |--- class: p
+|   |--- bruises=no >  0.50
+|   |   |--- class: p
+|--- odor=none >  0.50
+|   |--- stalk-surface-below-ring=scaly <= 0.50
+|   |   |--- gill-color=green <= 0.50
+|   |   |   |--- class: e
+|   |   |--- gill-color=green >  0.50
+|   |   |   |--- class: p
+|   |--- stalk-surface-below-ring=scaly >  0.50
+|   |   |--- class: p

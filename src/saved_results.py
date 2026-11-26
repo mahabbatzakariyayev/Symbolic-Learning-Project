@@ -1,11 +1,21 @@
 """Read completed result files, including the original baseline runs."""
 
+import csv
 import json
 import re
 
 
 def valid_run_name(name):
     return re.fullmatch(r"[\w-]+", name) is not None
+
+
+def rows(path, delimiter=","):
+    with path.open(encoding="utf-8", newline="") as stream:
+        return list(csv.DictReader(stream, delimiter=delimiter))
+
+
+def json_file(path):
+    return json.loads(path.read_text(encoding="utf-8"))
 
 
 def completed_metrics(directory):

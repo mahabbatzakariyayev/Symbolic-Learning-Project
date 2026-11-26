@@ -1,0 +1,16 @@
+|--- odor=none <= 0.50
+|   |--- bruises=bruises <= 0.50
+|   |   |--- class: p
+|   |--- bruises=bruises >  0.50
+|   |   |--- stalk-shape=tapering <= 0.50
+|   |   |   |--- gill-size=broad <= 0.50
+|   |   |   |   |--- class: p
+|   |   |   |--- gill-size=broad >  0.50
+|   |   |   |   |--- class: e
+|   |   |--- stalk-shape=tapering >  0.50
+|   |   |   |--- class: p
+|--- odor=none >  0.50
+|   |--- stalk-surface-below-ring=scaly <= 0.50
+|   |   |--- class: e
+|   |--- stalk-surface-below-ring=scaly >  0.50
+|   |   |--- class: p

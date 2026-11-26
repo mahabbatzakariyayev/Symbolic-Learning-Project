@@ -1,0 +1,19 @@
+|--- odor=none <= 0.50
+|   |--- bruises=bruises <= 0.50
+|   |   |--- class: p
+|   |--- bruises=bruises >  0.50
+|   |   |--- odor=foul <= 0.50
+|   |   |   |--- odor=pungent <= 0.50
+|   |   |   |   |--- class: e
+|   |   |   |--- odor=pungent >  0.50
+|   |   |   |   |--- class: p
+|   |   |--- odor=foul >  0.50
+|   |   |   |--- class: p
+|--- odor=none >  0.50
+|   |--- spore-print-color=green <= 0.50
+|   |   |--- cap-color=yellow <= 0.50
+|   |   |   |--- class: e
+|   |   |--- cap-color=yellow >  0.50
+|   |   |   |--- class: p
+|   |--- spore-print-color=green >  0.50
+|   |   |--- class: p

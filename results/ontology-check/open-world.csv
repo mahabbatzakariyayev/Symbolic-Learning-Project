@@ -1,0 +1,4 @@
+id,bulbous_entailed,negated_bulbous_entailed,closed_world_absence,learned_concept_entailed
+mushroom_003086,true,false,false,true
+mushroom_005529,false,false,true,true
+mushroom_007387,false,false,true,false

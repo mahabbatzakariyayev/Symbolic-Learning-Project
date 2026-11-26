@@ -1,0 +1,6 @@
+expression	GillSizeNarrow or SporePrintColorChocolate
+expression_length	3
+candidates_tested	10000
+initialization_seconds	3.3984923
+learning_seconds	0.9784539
+evaluation_seconds	0.315673

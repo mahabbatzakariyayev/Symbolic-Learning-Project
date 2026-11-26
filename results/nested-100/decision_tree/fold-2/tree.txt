@@ -1,0 +1,19 @@
+|--- ring-type=pendant <= 0.50
+|   |--- stalk-root=equal <= 0.50
+|   |   |--- ring-number=one <= 0.50
+|   |   |   |--- class: e
+|   |   |--- ring-number=one >  0.50
+|   |   |   |--- class: p
+|   |--- stalk-root=equal >  0.50
+|   |   |--- class: e
+|--- ring-type=pendant >  0.50
+|   |--- cap-color=buff <= 0.50
+|   |   |--- cap-color=pink <= 0.50
+|   |   |   |--- odor=pungent <= 0.50
+|   |   |   |   |--- class: e
+|   |   |   |--- odor=pungent >  0.50
+|   |   |   |   |--- class: p
+|   |   |--- cap-color=pink >  0.50
+|   |   |   |--- class: p
+|   |--- cap-color=buff >  0.50
+|   |   |--- class: p

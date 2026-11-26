@@ -1,0 +1,22 @@
+|--- odor=none <= 0.50
+|   |--- bruises=bruises <= 0.50
+|   |   |--- class: p
+|   |--- bruises=bruises >  0.50
+|   |   |--- spore-print-color=chocolate <= 0.50
+|   |   |   |--- odor=pungent <= 0.50
+|   |   |   |   |--- class: e
+|   |   |   |--- odor=pungent >  0.50
+|   |   |   |   |--- class: p
+|   |   |--- spore-print-color=chocolate >  0.50
+|   |   |   |--- class: p
+|--- odor=none >  0.50
+|   |--- habitat=meadows <= 0.50
+|   |   |--- stalk-surface-below-ring=scaly <= 0.50
+|   |   |   |--- class: e
+|   |   |--- stalk-surface-below-ring=scaly >  0.50
+|   |   |   |--- gill-size=broad <= 0.50
+|   |   |   |   |--- class: p
+|   |   |   |--- gill-size=broad >  0.50
+|   |   |   |   |--- class: e
+|   |--- habitat=meadows >  0.50
+|   |   |--- class: p

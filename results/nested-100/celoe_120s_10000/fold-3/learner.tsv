@@ -1,0 +1,6 @@
+expression	GillSpacingClose and (BruisesNo or StalkColorBelowRingWhite)
+expression_length	5
+candidates_tested	10000
+initialization_seconds	3.4679682
+learning_seconds	0.7430379
+evaluation_seconds	0.2400301

@@ -4,6 +4,8 @@ This UFAZ course project compares class expressions learned by DL-Learner’s CE
 
 ## Reproduce the experiment
 
+For the written results, open the [course report](<submission/Mushroom Concept Induction Report.pdf>). Page 6 traces an actual learned concept, page 8 compares frozen concepts on 6,293 further benchmark rows, and page 9 tests the effect of training size and search language. The [OWL definition library](ontologies/learned/concepts.owl) and [fold-to-definition index](results/ontology-check/definitions.csv) identify exactly what CELOE returned. The reference fold-5 concept is `Rule05`.
+
 Use Python 3.14 and a JDK with `java` and `javac` on `PATH`. The reference runs used Python 3.14.8, Oracle JDK 27 and the official DL-Learner 1.5.0 binary ZIP. The Python environment is pinned in `requirements.txt`. [DL-Learner 1.5.0 release](https://github.com/SmartDataAnalytics/DL-Learner/releases/tag/1.5.0)
 
 Run these commands from the project root in PowerShell:
@@ -90,3 +92,8 @@ python -m src.holdout
 - [Verified results and interpretation](docs/results.md)
 - [Follow-up experiments on sample seed and size](docs/follow-up-results.md)
 - [Frozen concepts and trees on a common holdout](docs/common-holdout.md)
+- [Controlled experiments and native OWL checks](docs/controlled-experiments.md)
+
+The additional experiments and OWL exports can be reproduced with `python -m src.nested_size`, `python -m src.feature_rule` and `python -m src.export_concepts`, in that order. The first command trains 15 CELOE models and 30 baseline models on nested subsets of the original reference folds. The second fits a supplemental positive-OR classifier five times. The third regenerates the OWL library, uses native HermiT queries on two test graphs and compares their predictions with the original outputs. These commands regenerate their named outputs. Run them in a fresh checkout to preserve the measured runtime files in an existing copy.
+
+The original data archive is redistributed under CC BY 4.0. This project converts the feature rows to OWL and generates splits and predictions. [UCI dataset and citation](https://doi.org/10.24432/C5959T) · [License](https://creativecommons.org/licenses/by/4.0/)

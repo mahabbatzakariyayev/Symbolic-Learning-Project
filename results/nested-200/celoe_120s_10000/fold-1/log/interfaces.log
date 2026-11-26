@@ -1,0 +1,42 @@
+0    [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - Initializing component 'ks' of type OWL File ...
+3    [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - ... initialized component 'ks' in 1ms. Status: OK
+8    [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - Initializing component 'reasoner' of type closed world reasoner ...
+640  [main] INFO  org.dllearner.core.AbstractReasonerComponent  - Loaded reasoner: Pellet (com.clarkparsia.pellet.owlapiv3.PelletReasoner)
+644  [main] INFO  org.dllearner.reasoning.ClosedWorldReasoner  - Materializing TBox...
+644  [main] INFO  org.dllearner.reasoning.ClosedWorldReasoner  - materialising concepts
+691  [main] INFO  org.dllearner.reasoning.ClosedWorldReasoner  - materialising object properties ...
+692  [main] INFO  org.dllearner.reasoning.ClosedWorldReasoner  - materialising datatype properties
+734  [main] INFO  org.dllearner.reasoning.ClosedWorldReasoner  - ...TBox materialised in 90 ms.
+735  [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - ... initialized component 'reasoner' in 727ms. Status: OK
+740  [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - Initializing component 'op' of type rho refinement operator ...
+755  [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - ... initialized component 'op' in 15ms. Status: OK
+775  [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - Initializing component 'lp' of type PosNegLPStandard ...
+776  [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - ... initialized component 'lp' in 1ms. Status: OK
+795  [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - Initializing component 'alg' of type CELOE ...
+798  [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - ... initialized component 'alg' in 3ms. Status: OK
+836  [main] INFO  org.dllearner.algorithms.celoe.CELOE  - start class:Thing
+900  [main] INFO  org.dllearner.algorithms.celoe.CELOE  - more accurate (48.50%) class expression found after 22ms: Thing
+922  [main] INFO  org.dllearner.algorithms.celoe.CELOE  - more accurate (50.50%) class expression found after 86ms: GillAttachmentFree
+1136 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - more accurate (51.00%) class expression found after 298ms: RingNumberOne or StalkSurfaceBelowRingSmooth
+1231 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - more accurate (59.50%) class expression found after 394ms: GillSpacingClose or StalkShapeEnlarging
+1277 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - more accurate (80.00%) class expression found after 440ms: GillSizeNarrow or StalkRootBulbous
+2068 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - Algorithm terminated successfully (time: 1s 232ms, 10000 descriptions tested, 502 nodes in the search tree).
+
+2068 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - number of retrievals: 10185
+retrieval reasoning time: 211ms ( 0ms per retrieval)
+(complex) subsumption checks: 86 (0 multiple)
+subsumption reasoning time: 19ms ( 0ms per subsumption check)
+overall reasoning time: 231ms
+
+2073 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - solutions:
+1: GillSizeNarrow or StalkRootBulbous (pred. acc.: 80.00%, F-measure: 82.91%)
+2: StalkRootBulbous or (GillSizeNarrow and VeilTypePartial) (pred. acc.: 80.00%, F-measure: 82.91%)
+3: StalkRootBulbous or (GillSizeNarrow and RingNumberOne) (pred. acc.: 80.00%, F-measure: 82.91%)
+4: StalkRootBulbous or (GillAttachmentFree and GillSizeNarrow) (pred. acc.: 80.00%, F-measure: 82.91%)
+5: GillSizeNarrow or (StalkRootBulbous and VeilTypePartial) (pred. acc.: 80.00%, F-measure: 82.91%)
+6: GillSizeNarrow or (StalkRootBulbous and VeilColorWhite) (pred. acc.: 80.00%, F-measure: 82.91%)
+7: GillSizeNarrow or (GillSpacingClose and StalkRootBulbous) (pred. acc.: 80.00%, F-measure: 82.91%)
+8: GillSizeNarrow or (GillSizeBroad and StalkRootBulbous) (pred. acc.: 80.00%, F-measure: 82.91%)
+9: GillSizeNarrow or (GillAttachmentFree and StalkRootBulbous) (pred. acc.: 80.00%, F-measure: 82.91%)
+10: GillAttachmentFree and (GillSizeNarrow or StalkRootBulbous) (pred. acc.: 80.00%, F-measure: 82.91%)
+

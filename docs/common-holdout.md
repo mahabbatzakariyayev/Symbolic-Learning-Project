@@ -4,6 +4,8 @@ The reference fold-5 rule had test F1 0.787. The more specific expression learne
 
 ## Which rows and models?
 
+The later nested-size and single-feature diagnostics reused only the original 500 reference rows. They add no new IDs to the exclusion set.
+
 We excluded the union of all row IDs in the reference experiment, the five follow-ups and both smoke runs. Those eight manifests contain 1,831 distinct rows. We used every remaining row from the 8,124-row archive, giving 3,031 positive and 3,262 edible-label cases. The full dataset contains zero duplicate predictor rows. The common set covers additional observations from the same benchmark and gives no estimate of performance on a new species or data source.
 
 There were 70 selected CELOE results across the six five-fold experiments and 11 distinct expression texts. We evaluated every distinct text once. The table highlights the two expressions discussed in the earlier experiments and the tree from the same training fold as each example. The seed-73 tree comes from fold 1, the first fold in which that run returned its repeated expression. No tree was trained on a common-holdout row.

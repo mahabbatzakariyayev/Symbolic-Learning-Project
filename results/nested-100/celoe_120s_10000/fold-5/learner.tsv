@@ -1,0 +1,6 @@
+expression	SporePrintColorChocolate or (GillSizeNarrow and (StalkSurfaceAboveRingSilky or StalkSurfaceAboveRingSmooth))
+expression_length	7
+candidates_tested	10000
+initialization_seconds	3.8783543
+learning_seconds	0.7806086
+evaluation_seconds	0.2928746

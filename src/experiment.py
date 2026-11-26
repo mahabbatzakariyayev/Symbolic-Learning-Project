@@ -221,7 +221,7 @@ def render_tree(estimator, vectorizer, schema):
     return export_text(estimator, feature_names=feature_names, max_depth=estimator.get_depth())
 
 
-def java_command(home):
+def java_command(home, driver="RunCeloe"):
     binaries = {name: shutil.which(name) for name in ("java", "javac")}
     if not all(binaries.values()):
         raise RuntimeError("Both java and javac must be on PATH")
@@ -230,7 +230,7 @@ def java_command(home):
     classes = ROOT / ".tools/classes"
     classes.mkdir(parents=True, exist_ok=True)
     libraries = str(home / "lib" / "*")
-    subprocess.run([binaries["javac"], "-cp", libraries, "-d", str(classes), str(ROOT / "src/RunCeloe.java")], check=True)
+    subprocess.run([binaries["javac"], "-cp", libraries, "-d", str(classes), str(ROOT / "src" / f"{driver}.java")], check=True)
     java_properties = subprocess.check_output(
         [binaries["java"], "-XshowSettings:properties", "-version"], stderr=subprocess.STDOUT, text=True,
     ).splitlines()
@@ -240,7 +240,7 @@ def java_command(home):
     command = [
         str(java), "--add-opens=java.base/java.lang=ALL-UNNAMED",
         "--add-opens=java.base/java.lang.invoke=ALL-UNNAMED", "-Xmx768m", "-cp",
-        os.pathsep.join((str(classes), str(home / "etc"), libraries)), "RunCeloe",
+        os.pathsep.join((str(classes), str(home / "etc"), libraries)), driver,
     ]
     return command, version
 
@@ -249,17 +249,19 @@ def symbolic_model(seconds, limit):
     return f"celoe_{seconds}s_{limit if limit else 'unlimited'}"
 
 
-def run_symbolic(run, fold, expected, seconds, limit, command, java_version, jobs):
+def run_symbolic(run, fold, expected, seconds, limit, command, java_version, jobs, *, train_owl=None, test_owl=None):
     model = symbolic_model(seconds, limit)
     destination = ROOT / "results" / run / model / f"fold-{fold}"
     config = ROOT / "config/runs" / run / model / f"fold-{fold}.conf"
     ontology = ROOT / "ontologies" / run / f"fold-{fold}"
+    train_owl = train_owl or ontology / "train.owl"
+    test_owl = test_owl or ontology / "test.owl"
     destination.mkdir(parents=True, exist_ok=True)
     config.parent.mkdir(parents=True, exist_ok=True)
     template = Template((ROOT / "config/celoe.conf.template").read_text(encoding="utf-8"))
     examples = {label: ", ".join(f'"{NS}{i}"' for i, value in expected["train"].items() if value == label) for label in ("p", "e")}
     config.write_text(template.substitute(
-        ontology=Path(os.path.relpath(ontology / "train.owl", config.parent)).as_posix(),
+        ontology=Path(os.path.relpath(train_owl, config.parent)).as_posix(),
         positive=examples["p"], negative=examples["e"], seconds=seconds, candidate_limit=limit,
     ), encoding="utf-8")
     status = destination / "status.json"
@@ -268,7 +270,7 @@ def run_symbolic(run, fold, expected, seconds, limit, command, java_version, job
     try:
         with (destination / "celoe.log").open("w", encoding="utf-8") as log:
             subprocess.run(
-                [*command, str(config), str(ontology / "train.owl"), str(ontology / "test.owl"), str(destination)],
+                [*command, str(config), str(train_owl), str(test_owl), str(destination)],
                 cwd=destination, stdout=log, stderr=subprocess.STDOUT, check=True, timeout=seconds + 120,
             )
         metadata = dict(line.split("\t", 1) for line in (destination / "learner.tsv").read_text(encoding="utf-8").splitlines())
@@ -369,6 +371,7 @@ def main():
     selected = list(BASELINES) if has_baseline else []
     if has_symbolic:
         selected.extend(symbolic_model(*setting) for setting in settings)
+        command, version = java_command(args.dl_home.resolve())
     features, labels, schema, summary = load()
     try:
         folds = prepare(run, features, labels, schema, summary, size, smoke, args.seed)
@@ -379,7 +382,6 @@ def main():
         if has_baseline:
             baseline(run, folds, features, labels, schema)
         if has_symbolic:
-            command, version = java_command(args.dl_home.resolve())
             with ThreadPoolExecutor(max_workers=args.jobs) as pool:
                 pending = [pool.submit(run_symbolic, run, fold, expected_labels(parts, labels), seconds, limit,
                                        command, version, args.jobs)

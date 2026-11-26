@@ -1,0 +1,48 @@
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.apache.jena.ext.com.google.common.cache.Striped64 (file:/C:/Users/mahabbat.zakariyayev/Desktop/Symbolic%20Learning/.tools/dllearner-1.5.0/lib/jena-shaded-guava-3.16.0.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.jena.ext.com.google.common.cache.Striped64
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+Initializing component 'ks' of type OWL File ...
+... initialized component 'ks' in 0ms. Status: OK
+Initializing component 'reasoner' of type closed world reasoner ...
+Loaded reasoner: Pellet (com.clarkparsia.pellet.owlapiv3.PelletReasoner)
+Materializing TBox...
+materialising concepts
+[.....] 0%[.....] 0%[.....] 1%[.....] 2%[.....] 3%[.....] 3%[.....] 4%[.....] 5%[.....] 6%[.....] 7%[.....] 7%[.....] 8%[.....] 9%[.....] 10%[.....] 11%[.....] 11%[.....] 12%[.....] 13%[.....] 14%[.....] 15%[.....] 15%[.....] 16%[.....] 17%[.....] 18%[.....] 19%[.....] 19%[=....] 20%[=....] 21%[=....] 22%[=....] 23%[=....] 23%[=....] 24%[=....] 25%[=....] 26%[=....] 26%[=....] 27%[=....] 28%[=....] 29%[=....] 30%[=....] 30%[=....] 31%[=....] 32%[=....] 33%[=....] 34%[=....] 34%[=....] 35%[=....] 36%[=....] 37%[=....] 38%[=....] 38%[=....] 39%[==...] 40%[==...] 41%[==...] 42%[==...] 42%[==...] 43%[==...] 44%[==...] 45%[==...] 46%[==...] 46%[==...] 47%[==...] 48%[==...] 49%[==...] 50%[==...] 50%[==...] 51%[==...] 52%[==...] 53%[==...] 53%[==...] 54%[==...] 55%[==...] 56%[==...] 57%[==...] 57%[==...] 58%[==...] 59%[===..] 60%[===..] 61%[===..] 61%[===..] 62%[===..] 63%[===..] 64%[===..] 65%[===..] 65%[===..] 66%[===..] 67%[===..] 68%[===..] 69%[===..] 69%[===..] 70%[===..] 71%[===..] 72%[===..] 73%[===..] 73%[===..] 74%[===..] 75%[===..] 76%[===..] 76%[===..] 77%[===..] 78%[===..] 79%[====.] 80%[====.] 80%[====.] 81%[====.] 82%[====.] 83%[====.] 84%[====.] 84%[====.] 85%[====.] 86%[====.] 87%[====.] 88%[====.] 88%[====.] 89%[====.] 90%[====.] 91%[====.] 92%[====.] 92%[====.] 93%[====.] 94%[====.] 95%[====.] 96%[====.] 96%[====.] 97%[====.] 98%[====.] 99%materialising object properties ...
+materialising datatype properties
+...TBox materialised in 122 ms.
+... initialized component 'reasoner' in 689ms. Status: OK
+Initializing component 'op' of type rho refinement operator ...
+... initialized component 'op' in 7ms. Status: OK
+Initializing component 'lp' of type PosNegLPStandard ...
+... initialized component 'lp' in 0ms. Status: OK
+Initializing component 'alg' of type CELOE ...
+... initialized component 'alg' in 5ms. Status: OK
+start class:Thing
+more accurate (48.00%) class expression found after 29ms: Thing
+more accurate (54.00%) class expression found after 88ms: RingNumberOne
+more accurate (57.00%) class expression found after 124ms: RingNumberOne and VeilColorWhite
+more accurate (59.00%) class expression found after 319ms: GillSpacingClose or StalkShapeEnlarging
+more accurate (80.00%) class expression found after 343ms: GillSizeNarrow or StalkRootBulbous
+more accurate (97.00%) class expression found after 388ms: GillSizeNarrow or (SporePrintColorChocolate and StalkRootBulbous)
+more accurate (98.00%) class expression found after 669ms: SporePrintColorChocolate or (GillSizeNarrow and (StalkSurfaceAboveRingSilky or StalkSurfaceAboveRingSmooth))
+Algorithm terminated successfully (time: 776ms, 10000 descriptions tested, 1066 nodes in the search tree).
+
+number of retrievals: 10099
+retrieval reasoning time: 119ms ( 0ms per retrieval)
+(complex) subsumption checks: 282 (0 multiple)
+subsumption reasoning time: 48ms ( 0ms per subsumption check)
+overall reasoning time: 167ms
+
+solutions:
+1: SporePrintColorChocolate or (GillSizeNarrow and (StalkSurfaceAboveRingSilky or StalkSurfaceAboveRingSmooth)) (pred. acc.: 98.00%, F-measure: 97.96%)
+2: SporePrintColorChocolate or (GillSizeNarrow and (StalkShapeTapering or StalkSurfaceAboveRingSmooth)) (pred. acc.: 98.00%, F-measure: 97.96%)
+3: SporePrintColorChocolate or (GillSizeNarrow and (StalkColorBelowRingWhite or StalkShapeTapering)) (pred. acc.: 98.00%, F-measure: 97.96%)
+4: SporePrintColorChocolate or (GillSizeNarrow and (RingTypePendant or StalkShapeTapering)) (pred. acc.: 98.00%, F-measure: 97.96%)
+5: SporePrintColorChocolate or (GillSizeNarrow and (RingTypeEvanescent or StalkShapeEnlarging)) (pred. acc.: 98.00%, F-measure: 97.96%)
+6: SporePrintColorChocolate or (GillSizeNarrow and (GillSpacingClose or StalkSurfaceAboveRingSmooth)) (pred. acc.: 98.00%, F-measure: 97.96%)
+7: SporePrintColorChocolate or (GillSizeNarrow and (GillSpacingClose or StalkShapeEnlarging)) (pred. acc.: 98.00%, F-measure: 97.96%)
+8: SporePrintColorChocolate or (GillSizeNarrow and (GillColorBuff or StalkSurfaceAboveRingSmooth)) (pred. acc.: 98.00%, F-measure: 97.96%)
+9: SporePrintColorChocolate or (GillSizeNarrow and (GillColorBuff or StalkShapeEnlarging)) (pred. acc.: 98.00%, F-measure: 97.96%)
+10: SporePrintColorChocolate or (GillSizeNarrow and (BruisesNo or StalkShapeEnlarging)) (pred. acc.: 98.00%, F-measure: 97.96%)
+

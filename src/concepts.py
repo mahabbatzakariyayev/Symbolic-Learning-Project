@@ -1,6 +1,7 @@
 """Display evaluated CELOE concepts from a saved experiment without rerunning it."""
 
 import argparse
+import json
 from pathlib import Path
 
 from src.dataset import ROOT
@@ -25,7 +26,10 @@ def show_concept(metrics, directory, details):
     if details:
         for filename in ("metrics.json", "predictions.csv", "celoe.log"):
             print(f"  {(path / filename).as_posix()}")
-        ontology = Path("ontologies") / path.parts[1] / path.name / "test.owl"
+        run = path.parts[1]
+        prep = json.loads((ROOT / "results" / run / "preparation.json").read_text(encoding="utf-8"))
+        graph_run = prep.get("reference_run", run)
+        ontology = Path("ontologies") / graph_run / path.name / "test.owl"
         print(f"  {ontology.as_posix()}")
 
 

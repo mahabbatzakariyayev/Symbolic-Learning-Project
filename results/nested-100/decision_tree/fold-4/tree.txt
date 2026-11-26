@@ -1,0 +1,19 @@
+|--- ring-type=pendant <= 0.50
+|   |--- odor=none <= 0.50
+|   |   |--- class: p
+|   |--- odor=none >  0.50
+|   |   |--- gill-size=broad <= 0.50
+|   |   |   |--- class: p
+|   |   |--- gill-size=broad >  0.50
+|   |   |   |--- class: e
+|--- ring-type=pendant >  0.50
+|   |--- odor=foul <= 0.50
+|   |   |--- odor=pungent <= 0.50
+|   |   |   |--- odor=creosote <= 0.50
+|   |   |   |   |--- class: e
+|   |   |   |--- odor=creosote >  0.50
+|   |   |   |   |--- class: p
+|   |   |--- odor=pungent >  0.50
+|   |   |   |--- class: p
+|   |--- odor=foul >  0.50
+|   |   |--- class: p

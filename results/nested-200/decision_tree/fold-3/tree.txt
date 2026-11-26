@@ -1,0 +1,22 @@
+|--- odor=none <= 0.50
+|   |--- bruises=no <= 0.50
+|   |   |--- odor=foul <= 0.50
+|   |   |   |--- odor=pungent <= 0.50
+|   |   |   |   |--- class: e
+|   |   |   |--- odor=pungent >  0.50
+|   |   |   |   |--- class: p
+|   |   |--- odor=foul >  0.50
+|   |   |   |--- class: p
+|   |--- bruises=no >  0.50
+|   |   |--- class: p
+|--- odor=none >  0.50
+|   |--- habitat=meadows <= 0.50
+|   |   |--- stalk-surface-below-ring=scaly <= 0.50
+|   |   |   |--- class: e
+|   |   |--- stalk-surface-below-ring=scaly >  0.50
+|   |   |   |--- ring-type=evanescent <= 0.50
+|   |   |   |   |--- class: e
+|   |   |   |--- ring-type=evanescent >  0.50
+|   |   |   |   |--- class: p
+|   |--- habitat=meadows >  0.50
+|   |   |--- class: p

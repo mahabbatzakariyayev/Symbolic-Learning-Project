@@ -1,0 +1,42 @@
+0    [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - Initializing component 'ks' of type OWL File ...
+2    [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - ... initialized component 'ks' in 0ms. Status: OK
+6    [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - Initializing component 'reasoner' of type closed world reasoner ...
+517  [main] INFO  org.dllearner.core.AbstractReasonerComponent  - Loaded reasoner: Pellet (com.clarkparsia.pellet.owlapiv3.PelletReasoner)
+549  [main] INFO  org.dllearner.reasoning.ClosedWorldReasoner  - Materializing TBox...
+549  [main] INFO  org.dllearner.reasoning.ClosedWorldReasoner  - materialising concepts
+650  [main] INFO  org.dllearner.reasoning.ClosedWorldReasoner  - materialising object properties ...
+651  [main] INFO  org.dllearner.reasoning.ClosedWorldReasoner  - materialising datatype properties
+717  [main] INFO  org.dllearner.reasoning.ClosedWorldReasoner  - ...TBox materialised in 168 ms.
+718  [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - ... initialized component 'reasoner' in 711ms. Status: OK
+732  [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - Initializing component 'op' of type rho refinement operator ...
+745  [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - ... initialized component 'op' in 13ms. Status: OK
+783  [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - Initializing component 'lp' of type PosNegLPStandard ...
+796  [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - ... initialized component 'lp' in 0ms. Status: OK
+826  [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - Initializing component 'alg' of type CELOE ...
+833  [main] INFO  org.dllearner.configuration.spring.ComponentInitializationBeanPostProcessor  - ... initialized component 'alg' in 7ms. Status: OK
+882  [main] INFO  org.dllearner.algorithms.celoe.CELOE  - start class:Thing
+976  [main] INFO  org.dllearner.algorithms.celoe.CELOE  - more accurate (48.00%) class expression found after 46ms: Thing
+1003 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - more accurate (56.00%) class expression found after 120ms: GillSpacingClose
+1048 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - more accurate (59.00%) class expression found after 164ms: GillSpacingClose and VeilColorWhite
+1281 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - more accurate (78.00%) class expression found after 398ms: GillSizeNarrow or StalkRootBulbous
+1342 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - more accurate (97.00%) class expression found after 460ms: GillSizeNarrow or (SporePrintColorChocolate and StalkRootBulbous)
+1856 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - Algorithm terminated successfully (time: 974ms, 10000 descriptions tested, 1121 nodes in the search tree).
+
+1857 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - number of retrievals: 10086
+retrieval reasoning time: 153ms ( 0ms per retrieval)
+(complex) subsumption checks: 190 (0 multiple)
+subsumption reasoning time: 66ms ( 0ms per subsumption check)
+overall reasoning time: 220ms
+
+1859 [main] INFO  org.dllearner.algorithms.celoe.CELOE  - solutions:
+1: GillSizeNarrow or SporePrintColorChocolate (pred. acc.: 97.00%, F-measure: 96.97%)
+2: SporePrintColorChocolate or (GillSizeNarrow and VeilTypePartial) (pred. acc.: 97.00%, F-measure: 96.97%)
+3: SporePrintColorChocolate or (GillSizeNarrow and VeilColorWhite) (pred. acc.: 97.00%, F-measure: 96.97%)
+4: SporePrintColorChocolate or (GillSizeNarrow and RingNumberOne) (pred. acc.: 97.00%, F-measure: 96.97%)
+5: SporePrintColorChocolate or (GillSizeNarrow and GillSpacingClose) (pred. acc.: 97.00%, F-measure: 96.97%)
+6: SporePrintColorChocolate or (GillAttachmentFree and GillSizeNarrow) (pred. acc.: 97.00%, F-measure: 96.97%)
+7: GillSizeNarrow or (SporePrintColorChocolate and StalkRootBulbous) (pred. acc.: 97.00%, F-measure: 96.97%)
+8: GillSizeNarrow or (OdorFoul and StalkRootBulbous) (pred. acc.: 97.00%, F-measure: 96.97%)
+9: GillSizeNarrow or (GillSizeBroad and SporePrintColorChocolate) (pred. acc.: 97.00%, F-measure: 96.97%)
+10: GillSizeNarrow or (GillAttachmentFree and SporePrintColorChocolate) (pred. acc.: 97.00%, F-measure: 96.97%)
+

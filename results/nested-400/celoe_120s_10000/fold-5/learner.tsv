@@ -1,0 +1,6 @@
+expression	GillSizeNarrow or StalkRootBulbous
+expression_length	3
+candidates_tested	10000
+initialization_seconds	6.228916
+learning_seconds	5.9268448
+evaluation_seconds	2.1381353

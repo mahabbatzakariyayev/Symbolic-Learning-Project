@@ -1,0 +1,86 @@
+run,model,fold,owl_class,expression,source
+sample-500,celoe_10s_2000,1,Rule01,GillAttachmentFree,results/sample-500/celoe_10s_2000/fold-1/learner.tsv
+sample-500,celoe_10s_2000,2,Rule01,GillAttachmentFree,results/sample-500/celoe_10s_2000/fold-2/learner.tsv
+sample-500,celoe_10s_2000,3,Rule01,GillAttachmentFree,results/sample-500/celoe_10s_2000/fold-3/learner.tsv
+sample-500,celoe_10s_2000,4,Rule02,GillSpacingClose or StalkSurfaceBelowRingSmooth,results/sample-500/celoe_10s_2000/fold-4/learner.tsv
+sample-500,celoe_10s_2000,5,Rule01,GillAttachmentFree,results/sample-500/celoe_10s_2000/fold-5/learner.tsv
+sample-500,celoe_10s_unlimited,1,Rule03,StalkColorBelowRingWhite or (BruisesNo and GillAttachmentFree),results/sample-500/celoe_10s_unlimited/fold-1/learner.tsv
+sample-500,celoe_10s_unlimited,2,Rule04,BruisesNo or (StalkColorAboveRingWhite and StalkColorBelowRingWhite),results/sample-500/celoe_10s_unlimited/fold-2/learner.tsv
+sample-500,celoe_10s_unlimited,3,Rule04,BruisesNo or (StalkColorAboveRingWhite and StalkColorBelowRingWhite),results/sample-500/celoe_10s_unlimited/fold-3/learner.tsv
+sample-500,celoe_10s_unlimited,4,Rule04,BruisesNo or (StalkColorAboveRingWhite and StalkColorBelowRingWhite),results/sample-500/celoe_10s_unlimited/fold-4/learner.tsv
+sample-500,celoe_10s_unlimited,5,Rule05,GillSizeNarrow or StalkRootBulbous,results/sample-500/celoe_10s_unlimited/fold-5/learner.tsv
+sample-500,celoe_60s_2000,1,Rule01,GillAttachmentFree,results/sample-500/celoe_60s_2000/fold-1/learner.tsv
+sample-500,celoe_60s_2000,2,Rule01,GillAttachmentFree,results/sample-500/celoe_60s_2000/fold-2/learner.tsv
+sample-500,celoe_60s_2000,3,Rule01,GillAttachmentFree,results/sample-500/celoe_60s_2000/fold-3/learner.tsv
+sample-500,celoe_60s_2000,4,Rule02,GillSpacingClose or StalkSurfaceBelowRingSmooth,results/sample-500/celoe_60s_2000/fold-4/learner.tsv
+sample-500,celoe_60s_2000,5,Rule01,GillAttachmentFree,results/sample-500/celoe_60s_2000/fold-5/learner.tsv
+sample-500,celoe_60s_unlimited,1,Rule03,StalkColorBelowRingWhite or (BruisesNo and GillAttachmentFree),results/sample-500/celoe_60s_unlimited/fold-1/learner.tsv
+sample-500,celoe_60s_unlimited,2,Rule04,BruisesNo or (StalkColorAboveRingWhite and StalkColorBelowRingWhite),results/sample-500/celoe_60s_unlimited/fold-2/learner.tsv
+sample-500,celoe_60s_unlimited,3,Rule04,BruisesNo or (StalkColorAboveRingWhite and StalkColorBelowRingWhite),results/sample-500/celoe_60s_unlimited/fold-3/learner.tsv
+sample-500,celoe_60s_unlimited,4,Rule04,BruisesNo or (StalkColorAboveRingWhite and StalkColorBelowRingWhite),results/sample-500/celoe_60s_unlimited/fold-4/learner.tsv
+sample-500,celoe_60s_unlimited,5,Rule06,StalkRootBulbous or (GillSizeNarrow and (OdorPungent or SporePrintColorWhite)),results/sample-500/celoe_60s_unlimited/fold-5/learner.tsv
+followup-250-seed-42,celoe_10s_2000,1,Rule07,GillSpacingClose or StalkSurfaceAboveRingSmooth,results/followup-250-seed-42/celoe_10s_2000/fold-1/learner.tsv
+followup-250-seed-42,celoe_10s_2000,2,Rule01,GillAttachmentFree,results/followup-250-seed-42/celoe_10s_2000/fold-2/learner.tsv
+followup-250-seed-42,celoe_10s_2000,3,Rule01,GillAttachmentFree,results/followup-250-seed-42/celoe_10s_2000/fold-3/learner.tsv
+followup-250-seed-42,celoe_10s_2000,4,Rule01,GillAttachmentFree,results/followup-250-seed-42/celoe_10s_2000/fold-4/learner.tsv
+followup-250-seed-42,celoe_10s_2000,5,Rule01,GillAttachmentFree,results/followup-250-seed-42/celoe_10s_2000/fold-5/learner.tsv
+followup-250-seed-42,celoe_10s_unlimited,1,Rule08,(GillSizeNarrow and GillSpacingClose) or (StalkRootBulbous and (SporePrintColorChocolate or StalkShapeEnlarging)),results/followup-250-seed-42/celoe_10s_unlimited/fold-1/learner.tsv
+followup-250-seed-42,celoe_10s_unlimited,2,Rule03,StalkColorBelowRingWhite or (BruisesNo and GillAttachmentFree),results/followup-250-seed-42/celoe_10s_unlimited/fold-2/learner.tsv
+followup-250-seed-42,celoe_10s_unlimited,3,Rule03,StalkColorBelowRingWhite or (BruisesNo and GillAttachmentFree),results/followup-250-seed-42/celoe_10s_unlimited/fold-3/learner.tsv
+followup-250-seed-42,celoe_10s_unlimited,4,Rule09,(BruisesNo and GillAttachmentFree) or (StalkColorAboveRingWhite and StalkColorBelowRingWhite),results/followup-250-seed-42/celoe_10s_unlimited/fold-4/learner.tsv
+followup-250-seed-42,celoe_10s_unlimited,5,Rule04,BruisesNo or (StalkColorAboveRingWhite and StalkColorBelowRingWhite),results/followup-250-seed-42/celoe_10s_unlimited/fold-5/learner.tsv
+followup-500-seed-17,celoe_10s_2000,1,Rule02,GillSpacingClose or StalkSurfaceBelowRingSmooth,results/followup-500-seed-17/celoe_10s_2000/fold-1/learner.tsv
+followup-500-seed-17,celoe_10s_2000,2,Rule02,GillSpacingClose or StalkSurfaceBelowRingSmooth,results/followup-500-seed-17/celoe_10s_2000/fold-2/learner.tsv
+followup-500-seed-17,celoe_10s_2000,3,Rule07,GillSpacingClose or StalkSurfaceAboveRingSmooth,results/followup-500-seed-17/celoe_10s_2000/fold-3/learner.tsv
+followup-500-seed-17,celoe_10s_2000,4,Rule02,GillSpacingClose or StalkSurfaceBelowRingSmooth,results/followup-500-seed-17/celoe_10s_2000/fold-4/learner.tsv
+followup-500-seed-17,celoe_10s_2000,5,Rule02,GillSpacingClose or StalkSurfaceBelowRingSmooth,results/followup-500-seed-17/celoe_10s_2000/fold-5/learner.tsv
+followup-500-seed-17,celoe_10s_unlimited,1,Rule10,OdorCreosote or (GillSpacingClose and VeilColorWhite),results/followup-500-seed-17/celoe_10s_unlimited/fold-1/learner.tsv
+followup-500-seed-17,celoe_10s_unlimited,2,Rule08,(GillSizeNarrow and GillSpacingClose) or (StalkRootBulbous and (SporePrintColorChocolate or StalkShapeEnlarging)),results/followup-500-seed-17/celoe_10s_unlimited/fold-2/learner.tsv
+followup-500-seed-17,celoe_10s_unlimited,3,Rule10,OdorCreosote or (GillSpacingClose and VeilColorWhite),results/followup-500-seed-17/celoe_10s_unlimited/fold-3/learner.tsv
+followup-500-seed-17,celoe_10s_unlimited,4,Rule10,OdorCreosote or (GillSpacingClose and VeilColorWhite),results/followup-500-seed-17/celoe_10s_unlimited/fold-4/learner.tsv
+followup-500-seed-17,celoe_10s_unlimited,5,Rule10,OdorCreosote or (GillSpacingClose and VeilColorWhite),results/followup-500-seed-17/celoe_10s_unlimited/fold-5/learner.tsv
+followup-500-seed-42,celoe_10s_2000,1,Rule01,GillAttachmentFree,results/followup-500-seed-42/celoe_10s_2000/fold-1/learner.tsv
+followup-500-seed-42,celoe_10s_2000,2,Rule01,GillAttachmentFree,results/followup-500-seed-42/celoe_10s_2000/fold-2/learner.tsv
+followup-500-seed-42,celoe_10s_2000,3,Rule01,GillAttachmentFree,results/followup-500-seed-42/celoe_10s_2000/fold-3/learner.tsv
+followup-500-seed-42,celoe_10s_2000,4,Rule02,GillSpacingClose or StalkSurfaceBelowRingSmooth,results/followup-500-seed-42/celoe_10s_2000/fold-4/learner.tsv
+followup-500-seed-42,celoe_10s_2000,5,Rule01,GillAttachmentFree,results/followup-500-seed-42/celoe_10s_2000/fold-5/learner.tsv
+followup-500-seed-42,celoe_10s_unlimited,1,Rule03,StalkColorBelowRingWhite or (BruisesNo and GillAttachmentFree),results/followup-500-seed-42/celoe_10s_unlimited/fold-1/learner.tsv
+followup-500-seed-42,celoe_10s_unlimited,2,Rule04,BruisesNo or (StalkColorAboveRingWhite and StalkColorBelowRingWhite),results/followup-500-seed-42/celoe_10s_unlimited/fold-2/learner.tsv
+followup-500-seed-42,celoe_10s_unlimited,3,Rule04,BruisesNo or (StalkColorAboveRingWhite and StalkColorBelowRingWhite),results/followup-500-seed-42/celoe_10s_unlimited/fold-3/learner.tsv
+followup-500-seed-42,celoe_10s_unlimited,4,Rule04,BruisesNo or (StalkColorAboveRingWhite and StalkColorBelowRingWhite),results/followup-500-seed-42/celoe_10s_unlimited/fold-4/learner.tsv
+followup-500-seed-42,celoe_10s_unlimited,5,Rule11,GillSizeNarrow or (StalkRootBulbous and (SporePrintColorChocolate or SporePrintColorGreen)),results/followup-500-seed-42/celoe_10s_unlimited/fold-5/learner.tsv
+followup-500-seed-73,celoe_10s_2000,1,Rule02,GillSpacingClose or StalkSurfaceBelowRingSmooth,results/followup-500-seed-73/celoe_10s_2000/fold-1/learner.tsv
+followup-500-seed-73,celoe_10s_2000,2,Rule07,GillSpacingClose or StalkSurfaceAboveRingSmooth,results/followup-500-seed-73/celoe_10s_2000/fold-2/learner.tsv
+followup-500-seed-73,celoe_10s_2000,3,Rule07,GillSpacingClose or StalkSurfaceAboveRingSmooth,results/followup-500-seed-73/celoe_10s_2000/fold-3/learner.tsv
+followup-500-seed-73,celoe_10s_2000,4,Rule07,GillSpacingClose or StalkSurfaceAboveRingSmooth,results/followup-500-seed-73/celoe_10s_2000/fold-4/learner.tsv
+followup-500-seed-73,celoe_10s_2000,5,Rule07,GillSpacingClose or StalkSurfaceAboveRingSmooth,results/followup-500-seed-73/celoe_10s_2000/fold-5/learner.tsv
+followup-500-seed-73,celoe_10s_unlimited,1,Rule08,(GillSizeNarrow and GillSpacingClose) or (StalkRootBulbous and (SporePrintColorChocolate or StalkShapeEnlarging)),results/followup-500-seed-73/celoe_10s_unlimited/fold-1/learner.tsv
+followup-500-seed-73,celoe_10s_unlimited,2,Rule08,(GillSizeNarrow and GillSpacingClose) or (StalkRootBulbous and (SporePrintColorChocolate or StalkShapeEnlarging)),results/followup-500-seed-73/celoe_10s_unlimited/fold-2/learner.tsv
+followup-500-seed-73,celoe_10s_unlimited,3,Rule08,(GillSizeNarrow and GillSpacingClose) or (StalkRootBulbous and (SporePrintColorChocolate or StalkShapeEnlarging)),results/followup-500-seed-73/celoe_10s_unlimited/fold-3/learner.tsv
+followup-500-seed-73,celoe_10s_unlimited,4,Rule08,(GillSizeNarrow and GillSpacingClose) or (StalkRootBulbous and (SporePrintColorChocolate or StalkShapeEnlarging)),results/followup-500-seed-73/celoe_10s_unlimited/fold-4/learner.tsv
+followup-500-seed-73,celoe_10s_unlimited,5,Rule08,(GillSizeNarrow and GillSpacingClose) or (StalkRootBulbous and (SporePrintColorChocolate or StalkShapeEnlarging)),results/followup-500-seed-73/celoe_10s_unlimited/fold-5/learner.tsv
+followup-1000-seed-42,celoe_10s_2000,1,Rule02,GillSpacingClose or StalkSurfaceBelowRingSmooth,results/followup-1000-seed-42/celoe_10s_2000/fold-1/learner.tsv
+followup-1000-seed-42,celoe_10s_2000,2,Rule01,GillAttachmentFree,results/followup-1000-seed-42/celoe_10s_2000/fold-2/learner.tsv
+followup-1000-seed-42,celoe_10s_2000,3,Rule01,GillAttachmentFree,results/followup-1000-seed-42/celoe_10s_2000/fold-3/learner.tsv
+followup-1000-seed-42,celoe_10s_2000,4,Rule01,GillAttachmentFree,results/followup-1000-seed-42/celoe_10s_2000/fold-4/learner.tsv
+followup-1000-seed-42,celoe_10s_2000,5,Rule01,GillAttachmentFree,results/followup-1000-seed-42/celoe_10s_2000/fold-5/learner.tsv
+followup-1000-seed-42,celoe_10s_unlimited,1,Rule04,BruisesNo or (StalkColorAboveRingWhite and StalkColorBelowRingWhite),results/followup-1000-seed-42/celoe_10s_unlimited/fold-1/learner.tsv
+followup-1000-seed-42,celoe_10s_unlimited,2,Rule04,BruisesNo or (StalkColorAboveRingWhite and StalkColorBelowRingWhite),results/followup-1000-seed-42/celoe_10s_unlimited/fold-2/learner.tsv
+followup-1000-seed-42,celoe_10s_unlimited,3,Rule04,BruisesNo or (StalkColorAboveRingWhite and StalkColorBelowRingWhite),results/followup-1000-seed-42/celoe_10s_unlimited/fold-3/learner.tsv
+followup-1000-seed-42,celoe_10s_unlimited,4,Rule04,BruisesNo or (StalkColorAboveRingWhite and StalkColorBelowRingWhite),results/followup-1000-seed-42/celoe_10s_unlimited/fold-4/learner.tsv
+followup-1000-seed-42,celoe_10s_unlimited,5,Rule04,BruisesNo or (StalkColorAboveRingWhite and StalkColorBelowRingWhite),results/followup-1000-seed-42/celoe_10s_unlimited/fold-5/learner.tsv
+nested-100,celoe_120s_10000,1,Rule12,SporePrintColorChocolate or (GillSizeNarrow and (StalkSurfaceAboveRingSilky or StalkSurfaceAboveRingSmooth)),results/nested-100/celoe_120s_10000/fold-1/learner.tsv
+nested-100,celoe_120s_10000,2,Rule05,GillSizeNarrow or StalkRootBulbous,results/nested-100/celoe_120s_10000/fold-2/learner.tsv
+nested-100,celoe_120s_10000,3,Rule13,GillSpacingClose and (BruisesNo or StalkColorBelowRingWhite),results/nested-100/celoe_120s_10000/fold-3/learner.tsv
+nested-100,celoe_120s_10000,4,Rule14,GillSizeNarrow or SporePrintColorChocolate,results/nested-100/celoe_120s_10000/fold-4/learner.tsv
+nested-100,celoe_120s_10000,5,Rule12,SporePrintColorChocolate or (GillSizeNarrow and (StalkSurfaceAboveRingSilky or StalkSurfaceAboveRingSmooth)),results/nested-100/celoe_120s_10000/fold-5/learner.tsv
+nested-200,celoe_120s_10000,1,Rule05,GillSizeNarrow or StalkRootBulbous,results/nested-200/celoe_120s_10000/fold-1/learner.tsv
+nested-200,celoe_120s_10000,2,Rule03,StalkColorBelowRingWhite or (BruisesNo and GillAttachmentFree),results/nested-200/celoe_120s_10000/fold-2/learner.tsv
+nested-200,celoe_120s_10000,3,Rule15,StalkColorBelowRingWhite or (BruisesNo and VeilColorWhite),results/nested-200/celoe_120s_10000/fold-3/learner.tsv
+nested-200,celoe_120s_10000,4,Rule15,StalkColorBelowRingWhite or (BruisesNo and VeilColorWhite),results/nested-200/celoe_120s_10000/fold-4/learner.tsv
+nested-200,celoe_120s_10000,5,Rule05,GillSizeNarrow or StalkRootBulbous,results/nested-200/celoe_120s_10000/fold-5/learner.tsv
+nested-400,celoe_120s_10000,1,Rule03,StalkColorBelowRingWhite or (BruisesNo and GillAttachmentFree),results/nested-400/celoe_120s_10000/fold-1/learner.tsv
+nested-400,celoe_120s_10000,2,Rule04,BruisesNo or (StalkColorAboveRingWhite and StalkColorBelowRingWhite),results/nested-400/celoe_120s_10000/fold-2/learner.tsv
+nested-400,celoe_120s_10000,3,Rule04,BruisesNo or (StalkColorAboveRingWhite and StalkColorBelowRingWhite),results/nested-400/celoe_120s_10000/fold-3/learner.tsv
+nested-400,celoe_120s_10000,4,Rule04,BruisesNo or (StalkColorAboveRingWhite and StalkColorBelowRingWhite),results/nested-400/celoe_120s_10000/fold-4/learner.tsv
+nested-400,celoe_120s_10000,5,Rule05,GillSizeNarrow or StalkRootBulbous,results/nested-400/celoe_120s_10000/fold-5/learner.tsv

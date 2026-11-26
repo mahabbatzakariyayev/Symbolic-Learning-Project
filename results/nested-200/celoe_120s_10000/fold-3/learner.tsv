@@ -1,0 +1,6 @@
+expression	StalkColorBelowRingWhite or (BruisesNo and VeilColorWhite)
+expression_length	5
+candidates_tested	10000
+initialization_seconds	3.4414206
+learning_seconds	1.3232734
+evaluation_seconds	0.3338914
