@@ -1,10 +1,14 @@
 # Symbolic Learning on the UCI Mushroom dataset
 
-This UFAZ course project compares class expressions learned by DL-Learner’s CELOE algorithm with a decision tree and a majority-class baseline. The target is the UCI label `p`, which includes cases the original data describes as of unknown edibility. This is an educational benchmark. [UCI Mushroom dataset](https://archive.ics.uci.edu/dataset/73/mushroom)
+Can a short rule distinguish mushrooms labeled poisonous from those labeled edible? We used DL-Learner’s CELOE algorithm to learn rules from cap, gill, stalk and other recorded features. We compared those rules with a decision tree and a model that always predicts the most common training label. UCI groups mushrooms of unknown edibility under the poisonous label (`p`). [UCI Mushroom dataset](https://archive.ics.uci.edu/dataset/73/mushroom)
+
+## Report and learned rules
+
+In reference fold 5, CELOE learned `GillSizeNarrow or StalkRootBulbous`. Either observation was enough to predict the poisonous label. The rule caught 48 of 49 positive cases in the test fold, but it also flagged 25 edible mushrooms. Page 6 of the report traces individual predictions. Page 8 compares this rule with others on 6,293 previously unused UCI rows. [Course report](<submission/Mushroom Concept Induction Report.pdf>)
+
+The OWL library names this rule `Rule05`. Its index shows which fold and search settings produced each definition. [OWL definitions](ontologies/learned/concepts.owl) · [Index by fold](results/ontology-check/definitions.csv)
 
 ## Reproduce the experiment
-
-For the written results, open the [course report](<submission/Mushroom Concept Induction Report.pdf>). Page 6 traces an actual learned concept, page 8 compares frozen concepts on 6,293 further benchmark rows, and page 9 tests the effect of training size and search language. The [OWL definition library](ontologies/learned/concepts.owl) and [fold-to-definition index](results/ontology-check/definitions.csv) identify exactly what CELOE returned. The reference fold-5 concept is `Rule05`.
 
 Use Python 3.14 and a JDK with `java` and `javac` on `PATH`. The reference runs used Python 3.14.8, Oracle JDK 27 and the official DL-Learner 1.5.0 binary ZIP. The Python environment is pinned in `requirements.txt`. [DL-Learner 1.5.0 release](https://github.com/SmartDataAnalytics/DL-Learner/releases/tag/1.5.0)
 
@@ -40,7 +44,7 @@ python -m src.concepts
 python -m src.concepts --run sample-500 --model celoe_10s_unlimited --fold 5
 ```
 
-The second command shows the selected expression `GillSizeNarrow or StalkRootBulbous`, its training and test scores, and its evidence files. `learner.tsv` contains the selected expression and search measurements. `celoe.log` contains the candidate solutions and their training scores. `metrics.json` contains the scores measured from the selected expression, including the held-out scores. `summary.csv` contains statistics across folds.
+The second command prints the fold-5 rule and its scores. In that fold’s directory, open `learner.tsv` for the selected expression and candidate count, `celoe.log` for the ranked training solutions, and `metrics.json` for the training and test scores. At the run level, `summary.csv` gives the mean and standard deviation across folds.
 
 ## Data, ontology and evaluation
 
@@ -57,7 +61,7 @@ Unknown values have no feature-value assertion. The ontology has no feature clos
 | `alg.maxExecutionTimeInSeconds` | 10, 60 |
 | `alg.maxClassExpressionTests` | 2,000, 0 (unlimited) |
 
-DL-Learner 1.5.0’s RhoDRDown operator has no configuration option that disables disjunction, so the candidate-test cap replaces the proposed constructor switch. Both conjunctions and disjunctions are available throughout the matrix. The native cap can overshoot because CELOE checks its stopping criterion at specific points in the search. The smoke test uses an 80-row stratified subset and the first split with budgets of 3 seconds and 2,000 candidates. Each experiment setting uses CELOE’s top training-ranked description. No setting is selected with test data. [Pinned CELOE implementation](https://github.com/SmartDataAnalytics/DL-Learner/blob/1.5.0/components-core/src/main/java/org/dllearner/algorithms/celoe/CELOE.java), [Pinned refinement operator](https://github.com/SmartDataAnalytics/DL-Learner/blob/1.5.0/components-core/src/main/java/org/dllearner/refinementoperators/RhoDRDown.java)
+We varied search time and the candidate limit. Both AND and OR were available in every run. DL-Learner 1.5.0’s RhoDRDown operator has no switch for turning off OR. CELOE checks its stopping conditions periodically, so a search can exceed the candidate limit. For each setting we evaluated the expression CELOE ranked first on the training examples. The preliminary smoke test used one split from an 80-row sample, a 3-second budget and a 2,000-candidate limit. [CELOE implementation](https://github.com/SmartDataAnalytics/DL-Learner/blob/1.5.0/components-core/src/main/java/org/dllearner/algorithms/celoe/CELOE.java) · [Refinement operator](https://github.com/SmartDataAnalytics/DL-Learner/blob/1.5.0/components-core/src/main/java/org/dllearner/refinementoperators/RhoDRDown.java)
 
 Precision, recall and F1 use `p` as positive. `tn`, `fp`, `fn`, and `tp` give the four confusion-matrix cells. Expression length counts atomic class occurrences (including `owl:Thing` or `owl:Nothing`, if returned) and the number of binary Boolean operators needed to write the expression. An `n`-ary conjunction or disjunction contributes `n - 1` operators. Tree complexity is depth and leaf count. Fold summaries use the sample standard deviation, so the single-fold smoke test has no standard deviation. Times separate data preparation, model initialization, learning, and evaluation. The reference symbolic run allows up to five simultaneous Java processes, so machine load and the number of candidates reached within a time budget can vary across repetitions.
 

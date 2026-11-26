@@ -19,11 +19,12 @@ MODEL = symbolic_model(SECONDS, CAP)
 
 
 def reference_folds(labels):
-    index = {mushroom_id(i): i for i in range(len(labels))}
-    source = rows(ROOT / "data/splits/sample-500/folds.csv")
-    for fold in range(1, 6):
-        yield {part: [index[row["id"]] for row in source if row["fold"] == str(fold) and row["partition"] == part]
-               for part in ("train", "test")}
+    row_index = {mushroom_id(i): i for i in range(len(labels))}
+    folds = {fold: {"train": [], "test": []} for fold in range(1, 6)}
+    for row in rows(ROOT / "data/splits/sample-500/folds.csv"):
+        fold = folds[int(row["fold"])]
+        fold[row["partition"]].append(row_index[row["id"]])
+    yield from folds.values()
 
 
 def partitions(labels):
