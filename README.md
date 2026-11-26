@@ -4,7 +4,7 @@ Can a short rule distinguish mushrooms labeled poisonous from those labeled edib
 
 ## Report and learned rules
 
-In reference fold 5, CELOE learned `GillSizeNarrow or StalkRootBulbous`. Either observation was enough to predict the poisonous label. The rule caught 48 of 49 positive cases in the test fold, but it also flagged 25 edible mushrooms. Page 6 of the report traces individual predictions. Page 8 compares this rule with others on 6,293 previously unused UCI rows. [Course report](<submission/Mushroom Concept Induction Report.pdf>)
+In reference fold 5, CELOE learned `GillSizeNarrow or StalkRootBulbous`. Either observation was enough to predict the poisonous label. The rule caught 48 of 49 positive cases in the test fold, but it also flagged 25 edible mushrooms. Page 4 traces three individual predictions. Page 5 compares the rule with a more specific expression on 6,293 previously unused UCI rows. [Report in Word](<submission/Mushroom Concept Induction Report.docx>) · [Report in PDF](<submission/Mushroom Concept Induction Report.pdf>)
 
 The OWL library names this rule `Rule05`. Its index shows which fold and search settings produced each definition. [OWL definitions](ontologies/learned/concepts.owl) · [Index by fold](results/ontology-check/definitions.csv)
 
